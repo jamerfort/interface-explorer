@@ -100,7 +100,7 @@ window.COMPONENTS.push({
       query: {matches: (i) => []},
       default_columns: ['Name', 'Enabled', 'Type', 'IPAddress', 'Port'],
       columns: ['Name', 'Enabled', 'Type', 'IPAddress', 'Port'],
-      view: 'settings',
+      view: 'conns',
       refresh_timer: null,
       refresh_interval_seconds: 15,
     }
