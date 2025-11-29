@@ -1,0 +1,925 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Export generator="IRIS" version="26" zv="IRIS for UNIX (Ubuntu Server LTS for x86-64 Containers) 2025.1 (Build 223U)" ts="2025-11-27 07:53:46">
+<Class name="DEMO.Production.AlertRule">
+<Description>
+</Description>
+<Super>Ens.Rule.Definition</Super>
+<TimeChanged>67536,28070.619462783</TimeChanged>
+<TimeCreated>67536,28070.6180607</TimeCreated>
+
+<Parameter name="RuleAssistClass">
+<Default>EnsLib.MsgRouter.RuleAssist</Default>
+</Parameter>
+
+<XData name="RuleDefinition">
+<XMLNamespace>http://www.intersystems.com/rule</XMLNamespace>
+<Data><![CDATA[
+<ruleDefinition alias="" context="EnsLib.MsgRouter.RoutingEngine" production="DEMO.Production">
+<ruleSet name="" effectiveBegin="" effectiveEnd="">
+<rule name="">
+</rule>
+</ruleSet>
+</ruleDefinition>
+]]></Data>
+</XData>
+</Class>
+
+
+<Class name="DEMO.Production">
+<Super>Ens.Production</Super>
+<TimeChanged>67536,28411.55762325</TimeChanged>
+<TimeCreated>67536,28070.256788327</TimeCreated>
+
+<XData name="ProductionDefinition">
+<Data><![CDATA[
+<Production Name="DEMO.Production" LogGeneralTraceEvents="false">
+  <Description></Description>
+  <ActorPoolSize>2</ActorPoolSize>
+  <Item Name="MsgRouter" Category="" ClassName="EnsLib.HL7.MsgRouter.RoutingEngine" PoolSize="1" Enabled="true" Foreground="false" Comment="This handles message routing logic." LogTraceEvents="false" Schedule="">
+    <Setting Target="Host" Name="Validation"></Setting>
+    <Setting Target="Host" Name="BusinessRuleName">DEMO.Production.RoutingRule</Setting>
+    <Setting Target="Host" Name="BadMessageHandler">BadMessageHandler</Setting>
+  </Item>
+  <Item Name="BadMessageHandler" Category="" ClassName="EnsLib.HL7.Operation.FileOperation" PoolSize="1" Enabled="false" Foreground="false" Comment="Bad messages are sent to this operation." LogTraceEvents="false" Schedule="">
+  </Item>
+  <Item Name="Ens.Alert" Category="" ClassName="EnsLib.MsgRouter.RoutingEngine" PoolSize="0" Enabled="true" Foreground="false" Comment="This handles Alert routing logic." LogTraceEvents="false" Schedule="">
+    <Setting Target="Host" Name="BusinessRuleName">DEMO.Production.AlertRule</Setting>
+  </Item>
+  <Item Name="EMailAlert" Category="" ClassName="EnsLib.EMail.AlertOperation" PoolSize="1" Enabled="false" Foreground="false" Comment="This sends alerts via e-mail." LogTraceEvents="false" Schedule="">
+  </Item>
+  <Item Name="PagerAlert" Category="" ClassName="EnsLib.EMail.AlertOperation" PoolSize="1" Enabled="false" Foreground="false" Comment="This sends alerts to a pager via e-mail." LogTraceEvents="false" Schedule="">
+  </Item>
+  <Item Name="HL7FileService" Category="" ClassName="EnsLib.HL7.Service.FileService" PoolSize="1" Enabled="false" Foreground="false" Comment="This is a default HL7 File Service." LogTraceEvents="false" Schedule="">
+    <Setting Target="Host" Name="TargetConfigNames">MsgRouter</Setting>
+  </Item>
+  <Item Name="HL7FileOperation" Category="" ClassName="EnsLib.HL7.Operation.FileOperation" PoolSize="1" Enabled="false" Foreground="false" Comment="This is a default HL7 File Operation." LogTraceEvents="false" Schedule="">
+  </Item>
+  <Item Name="allscripts_in_orm" Category="Green,Tier:6,Alpha" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting>
+    <Setting Target="Adapter" Name="Port">26886</Setting>
+    <Setting Target="Host" Name="AlertOnError">1</Setting>
+    <Setting Target="Host" Name="ArchiveIO">0</Setting>
+    <Setting Target="Host" Name="InactivityTimeout">300</Setting>
+    <Setting Target="Host" Name="SaveReplies">NotOKs</Setting>
+    <Setting Target="Adapter" Name="AllowedIPAddresses"></Setting>
+    <Setting Target="Adapter" Name="JobPerConnection">1</Setting>
+    <Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting>
+    <Setting Target="Adapter" Name="StayConnected">300</Setting>
+  </Item>
+  <Item Name="allscripts_out_orm" Category="Purple,Tier:1,Epsilon" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Adapter" Name="IPAddress">localhost</Setting>
+    <Setting Target="Adapter" Name="Port">26886</Setting>
+  </Item>
+  <Item Name="ambulatory_in_adt" Category="Yellow,Tier:6,Epsilon" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting>
+    <Setting Target="Adapter" Name="Port">56719</Setting>
+    <Setting Target="Host" Name="AlertOnError">1</Setting>
+    <Setting Target="Host" Name="ArchiveIO">0</Setting>
+    <Setting Target="Host" Name="InactivityTimeout">300</Setting>
+    <Setting Target="Host" Name="SaveReplies">IndexNotOKs</Setting>
+    <Setting Target="Adapter" Name="AllowedIPAddresses"></Setting>
+    <Setting Target="Adapter" Name="JobPerConnection">0</Setting>
+    <Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting>
+    <Setting Target="Adapter" Name="StayConnected">300</Setting>
+  </Item>
+  <Item Name="ambulatory_out_adt" Category="Blue,Tier:1,Alpha" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="This is a random comment." LogTraceEvents="false" Schedule="">
+    <Setting Target="Adapter" Name="IPAddress">10.233.197.165</Setting>
+    <Setting Target="Adapter" Name="Port">4170</Setting>
+  </Item>
+  <Item Name="anesthesia_in_orm" Category="Orange,Tier:2,Gamma" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="This is a random comment." LogTraceEvents="false" Schedule="">
+    <Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting>
+    <Setting Target="Adapter" Name="Port">57274</Setting>
+    <Setting Target="Host" Name="AlertOnError">1</Setting>
+    <Setting Target="Host" Name="ArchiveIO">1</Setting>
+    <Setting Target="Host" Name="InactivityTimeout"></Setting>
+    <Setting Target="Host" Name="SaveReplies">IndexAll</Setting>
+    <Setting Target="Adapter" Name="AllowedIPAddresses"></Setting>
+    <Setting Target="Adapter" Name="JobPerConnection">1</Setting>
+    <Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting>
+    <Setting Target="Adapter" Name="StayConnected">300</Setting>
+  </Item>
+  <Item Name="anesthesia_out_orm" Category="Orange,Tier:6,Beta" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Adapter" Name="IPAddress">172.19.95.216</Setting>
+    <Setting Target="Adapter" Name="Port">15798</Setting>
+  </Item>
+  <Item Name="bedboard_in_adt" Category="Red,Tier:1,Epsilon" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting>
+    <Setting Target="Adapter" Name="Port">31800</Setting>
+    <Setting Target="Host" Name="AlertOnError">1</Setting>
+    <Setting Target="Host" Name="ArchiveIO">1</Setting>
+    <Setting Target="Host" Name="InactivityTimeout">300</Setting>
+    <Setting Target="Host" Name="SaveReplies">NotOKs</Setting>
+    <Setting Target="Adapter" Name="AllowedIPAddresses"></Setting>
+    <Setting Target="Adapter" Name="JobPerConnection">0</Setting>
+    <Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting>
+    <Setting Target="Adapter" Name="StayConnected">300</Setting>
+  </Item>
+  <Item Name="bedboard_out_adt" Category="Orange,Tier:5,Gamma" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Adapter" Name="IPAddress">192.168.70.160</Setting>
+    <Setting Target="Adapter" Name="Port">56311</Setting>
+  </Item>
+  <Item Name="billing_in_dft" Category="Yellow,Tier:3,Delta" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting>
+    <Setting Target="Adapter" Name="Port">11812</Setting>
+    <Setting Target="Host" Name="AlertOnError">1</Setting>
+    <Setting Target="Host" Name="ArchiveIO">0</Setting>
+    <Setting Target="Host" Name="InactivityTimeout">300</Setting>
+    <Setting Target="Host" Name="SaveReplies">None</Setting>
+    <Setting Target="Adapter" Name="AllowedIPAddresses">192.168.65.55</Setting>
+    <Setting Target="Adapter" Name="JobPerConnection">1</Setting>
+    <Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting>
+    <Setting Target="Adapter" Name="StayConnected">600</Setting>
+  </Item>
+  <Item Name="billing_out_dft" Category="Blue,Tier:5,Epsilon" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="true" Schedule="">
+    <Setting Target="Adapter" Name="IPAddress">192.168.65.55</Setting>
+    <Setting Target="Adapter" Name="Port">25143</Setting>
+  </Item>
+  <Item Name="bloodbank_in_oru" Category="Red,Tier:1,Zeta" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting>
+    <Setting Target="Adapter" Name="Port">64777</Setting>
+    <Setting Target="Host" Name="AlertOnError">1</Setting>
+    <Setting Target="Host" Name="ArchiveIO">0</Setting>
+    <Setting Target="Host" Name="InactivityTimeout">300</Setting>
+    <Setting Target="Host" Name="SaveReplies">None</Setting>
+    <Setting Target="Adapter" Name="AllowedIPAddresses"></Setting>
+    <Setting Target="Adapter" Name="JobPerConnection">0</Setting>
+    <Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting>
+    <Setting Target="Adapter" Name="StayConnected">300</Setting>
+  </Item>
+  <Item Name="bloodbank_out_orm" Category="Orange,Tier:3,Beta" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Adapter" Name="IPAddress">192.168.39.202</Setting>
+    <Setting Target="Adapter" Name="Port">9538</Setting>
+  </Item>
+  <Item Name="cardiology_in_oru" Category="Green,Tier:1,Epsilon" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="true" Schedule="">
+    <Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting>
+    <Setting Target="Adapter" Name="Port">39474</Setting>
+    <Setting Target="Host" Name="AlertOnError">1</Setting>
+    <Setting Target="Host" Name="ArchiveIO">0</Setting>
+    <Setting Target="Host" Name="InactivityTimeout">300</Setting>
+    <Setting Target="Host" Name="SaveReplies">None</Setting>
+    <Setting Target="Adapter" Name="AllowedIPAddresses"></Setting>
+    <Setting Target="Adapter" Name="JobPerConnection">0</Setting>
+    <Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting>
+    <Setting Target="Adapter" Name="StayConnected">300</Setting>
+  </Item>
+  <Item Name="cardiology_out_orm" Category="Blue,Tier:6,Beta" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Adapter" Name="IPAddress">10.10.136.253</Setting>
+    <Setting Target="Adapter" Name="Port">23572</Setting>
+  </Item>
+  <Item Name="cerner_in_orm" Category="Orange,Tier:2,Alpha" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting>
+    <Setting Target="Adapter" Name="Port">9640</Setting>
+    <Setting Target="Host" Name="AlertOnError">1</Setting>
+    <Setting Target="Host" Name="ArchiveIO">0</Setting>
+    <Setting Target="Host" Name="InactivityTimeout">300</Setting>
+    <Setting Target="Host" Name="SaveReplies">NotOKs</Setting>
+    <Setting Target="Adapter" Name="AllowedIPAddresses"></Setting>
+    <Setting Target="Adapter" Name="JobPerConnection">1</Setting>
+    <Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting>
+    <Setting Target="Adapter" Name="StayConnected">300</Setting>
+  </Item>
+  <Item Name="cerner_out_orm" Category="Blue,Tier:1,Delta" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Adapter" Name="IPAddress">10.179.201.213</Setting>
+    <Setting Target="Adapter" Name="Port">52572</Setting>
+  </Item>
+  <Item Name="claims_in_dft" Category="Red,Tier:4,Beta" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting>
+    <Setting Target="Adapter" Name="Port">59129</Setting>
+    <Setting Target="Host" Name="AlertOnError">1</Setting>
+    <Setting Target="Host" Name="ArchiveIO">0</Setting>
+    <Setting Target="Host" Name="InactivityTimeout">300</Setting>
+    <Setting Target="Host" Name="SaveReplies">None</Setting>
+    <Setting Target="Adapter" Name="AllowedIPAddresses"></Setting>
+    <Setting Target="Adapter" Name="JobPerConnection">1</Setting>
+    <Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting>
+    <Setting Target="Adapter" Name="StayConnected">300</Setting>
+  </Item>
+  <Item Name="claims_out_dft" Category="Red,Tier:6,Epsilon" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Adapter" Name="IPAddress">10.165.242.73</Setting>
+    <Setting Target="Adapter" Name="Port">11351</Setting>
+  </Item>
+  <Item Name="consent_in_mdm" Category="Orange,Tier:5,Zeta" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting>
+    <Setting Target="Adapter" Name="Port">7971</Setting>
+    <Setting Target="Host" Name="AlertOnError">1</Setting>
+    <Setting Target="Host" Name="ArchiveIO">0</Setting>
+    <Setting Target="Host" Name="InactivityTimeout">0</Setting>
+    <Setting Target="Host" Name="SaveReplies">IndexAll</Setting>
+    <Setting Target="Adapter" Name="AllowedIPAddresses"></Setting>
+    <Setting Target="Adapter" Name="JobPerConnection">1</Setting>
+    <Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting>
+    <Setting Target="Adapter" Name="StayConnected">300</Setting>
+  </Item>
+  <Item Name="consent_out_mdm" Category="Green,Tier:2,Alpha" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Adapter" Name="IPAddress">192.168.208.131</Setting>
+    <Setting Target="Adapter" Name="Port">39360</Setting>
+  </Item>
+  <Item Name="device_in_mdm" Category="Purple,Tier:1,Beta" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Host" Name="MessageSchemaCategory">2.1</Setting>
+    <Setting Target="Adapter" Name="Port">53081</Setting>
+    <Setting Target="Host" Name="AlertOnError">1</Setting>
+    <Setting Target="Host" Name="ArchiveIO">0</Setting>
+    <Setting Target="Host" Name="InactivityTimeout"></Setting>
+    <Setting Target="Host" Name="SaveReplies">NotOKs</Setting>
+    <Setting Target="Adapter" Name="AllowedIPAddresses"></Setting>
+    <Setting Target="Adapter" Name="JobPerConnection">0</Setting>
+    <Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting>
+    <Setting Target="Adapter" Name="StayConnected">300</Setting>
+  </Item>
+  <Item Name="device_out_mdm" Category="Blue,Tier:4,Epsilon" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Adapter" Name="IPAddress">172.16.75.51</Setting>
+    <Setting Target="Adapter" Name="Port">16349</Setting>
+  </Item>
+  <Item Name="dicom_in_orm" Category="Blue,Tier:4,Zeta" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting>
+    <Setting Target="Adapter" Name="Port">8364</Setting>
+    <Setting Target="Host" Name="AlertOnError">1</Setting>
+    <Setting Target="Host" Name="ArchiveIO">0</Setting>
+    <Setting Target="Host" Name="InactivityTimeout">600</Setting>
+    <Setting Target="Host" Name="SaveReplies">None</Setting>
+    <Setting Target="Adapter" Name="AllowedIPAddresses"></Setting>
+    <Setting Target="Adapter" Name="JobPerConnection">0</Setting>
+    <Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting>
+    <Setting Target="Adapter" Name="StayConnected">300</Setting>
+  </Item>
+  <Item Name="dicom_out_orm" Category="Yellow,Tier:1,Alpha" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Adapter" Name="IPAddress">10.205.85.61</Setting>
+    <Setting Target="Adapter" Name="Port">51682</Setting>
+  </Item>
+  <Item Name="discharge_in_mdm" Category="Green,Tier:1,Epsilon" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting>
+    <Setting Target="Adapter" Name="Port">54944</Setting>
+    <Setting Target="Host" Name="AlertOnError">1</Setting>
+    <Setting Target="Host" Name="ArchiveIO">0</Setting>
+    <Setting Target="Host" Name="InactivityTimeout">300</Setting>
+    <Setting Target="Host" Name="SaveReplies">NotOKs</Setting>
+    <Setting Target="Adapter" Name="AllowedIPAddresses"></Setting>
+    <Setting Target="Adapter" Name="JobPerConnection">1</Setting>
+    <Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting>
+    <Setting Target="Adapter" Name="StayConnected">300</Setting>
+  </Item>
+  <Item Name="discharge_out_mdm" Category="Yellow,Tier:6,Alpha" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="false" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Adapter" Name="IPAddress">10.140.66.8</Setting>
+    <Setting Target="Adapter" Name="Port">57922</Setting>
+  </Item>
+  <Item Name="document_in_mdm" Category="Blue,Tier:6,Epsilon" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting>
+    <Setting Target="Adapter" Name="Port">20266</Setting>
+    <Setting Target="Host" Name="AlertOnError">0</Setting>
+    <Setting Target="Host" Name="ArchiveIO">0</Setting>
+    <Setting Target="Host" Name="InactivityTimeout">300</Setting>
+    <Setting Target="Host" Name="SaveReplies">None</Setting>
+    <Setting Target="Adapter" Name="AllowedIPAddresses"></Setting>
+    <Setting Target="Adapter" Name="JobPerConnection">1</Setting>
+    <Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting>
+    <Setting Target="Adapter" Name="StayConnected">600</Setting>
+  </Item>
+  <Item Name="document_out_mdm" Category="Green,Tier:5,Alpha" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="true" Schedule="">
+    <Setting Target="Adapter" Name="IPAddress">10.207.224.229</Setting>
+    <Setting Target="Adapter" Name="Port">32143</Setting>
+  </Item>
+  <Item Name="ed_in_adt" Category="Red,Tier:1,Gamma" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting>
+    <Setting Target="Adapter" Name="Port">4523</Setting>
+    <Setting Target="Host" Name="AlertOnError">1</Setting>
+    <Setting Target="Host" Name="ArchiveIO">0</Setting>
+    <Setting Target="Host" Name="InactivityTimeout">300</Setting>
+    <Setting Target="Host" Name="SaveReplies">NotOKs</Setting>
+    <Setting Target="Adapter" Name="AllowedIPAddresses"></Setting>
+    <Setting Target="Adapter" Name="JobPerConnection">1</Setting>
+    <Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting>
+    <Setting Target="Adapter" Name="StayConnected">600</Setting>
+  </Item>
+  <Item Name="ed_out_adt" Category="Blue,Tier:6,Epsilon" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="true" Schedule="">
+    <Setting Target="Adapter" Name="IPAddress">192.168.191.97</Setting>
+    <Setting Target="Adapter" Name="Port">23510</Setting>
+  </Item>
+  <Item Name="ehr_in_orm" Category="Blue,Tier:6,Alpha" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="false" Foreground="false" Comment="This will be decommissioned" LogTraceEvents="false" Schedule="">
+    <Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting>
+    <Setting Target="Adapter" Name="Port">17579</Setting>
+    <Setting Target="Host" Name="AlertOnError">1</Setting>
+    <Setting Target="Host" Name="ArchiveIO">0</Setting>
+    <Setting Target="Host" Name="InactivityTimeout">300</Setting>
+    <Setting Target="Host" Name="SaveReplies">None</Setting>
+    <Setting Target="Adapter" Name="AllowedIPAddresses"></Setting>
+    <Setting Target="Adapter" Name="JobPerConnection">0</Setting>
+    <Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting>
+    <Setting Target="Adapter" Name="StayConnected">300</Setting>
+  </Item>
+  <Item Name="ehr_out_oru" Category="Red,Tier:1,Beta" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Adapter" Name="IPAddress">192.168.248.203</Setting>
+    <Setting Target="Adapter" Name="Port">44036</Setting>
+  </Item>
+  <Item Name="ehrsuite_in_adt" Category="Purple,Tier:4,Alpha" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting>
+    <Setting Target="Adapter" Name="Port">13952</Setting>
+    <Setting Target="Host" Name="AlertOnError">1</Setting>
+    <Setting Target="Host" Name="ArchiveIO">0</Setting>
+    <Setting Target="Host" Name="InactivityTimeout">300</Setting>
+    <Setting Target="Host" Name="SaveReplies">None</Setting>
+    <Setting Target="Adapter" Name="AllowedIPAddresses"></Setting>
+    <Setting Target="Adapter" Name="JobPerConnection">1</Setting>
+    <Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting>
+    <Setting Target="Adapter" Name="StayConnected">0</Setting>
+  </Item>
+  <Item Name="ehrsuite_out_adt" Category="Orange,Tier:5,Epsilon" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="true" Schedule="">
+    <Setting Target="Adapter" Name="IPAddress">localhost</Setting>
+    <Setting Target="Adapter" Name="Port">4523</Setting>
+  </Item>
+  <Item Name="epic_in_adt" Category="Green,Tier:6,Zeta" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting>
+    <Setting Target="Adapter" Name="Port">54237</Setting>
+    <Setting Target="Host" Name="AlertOnError">1</Setting>
+    <Setting Target="Host" Name="ArchiveIO">0</Setting>
+    <Setting Target="Host" Name="InactivityTimeout">300</Setting>
+    <Setting Target="Host" Name="SaveReplies">NotOKs</Setting>
+    <Setting Target="Adapter" Name="AllowedIPAddresses"></Setting>
+    <Setting Target="Adapter" Name="JobPerConnection">1</Setting>
+    <Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting>
+    <Setting Target="Adapter" Name="StayConnected">300</Setting>
+  </Item>
+  <Item Name="epic_out_adt" Category="Green,Tier:6,Alpha" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="false" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Adapter" Name="IPAddress">10.33.237.102</Setting>
+    <Setting Target="Adapter" Name="Port">28921</Setting>
+  </Item>
+  <Item Name="fax_in_mdm" Category="Green,Tier:2,Epsilon" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting>
+    <Setting Target="Adapter" Name="Port">42656</Setting>
+    <Setting Target="Host" Name="AlertOnError">1</Setting>
+    <Setting Target="Host" Name="ArchiveIO">0</Setting>
+    <Setting Target="Host" Name="InactivityTimeout">300</Setting>
+    <Setting Target="Host" Name="SaveReplies">NotOKs</Setting>
+    <Setting Target="Adapter" Name="AllowedIPAddresses"></Setting>
+    <Setting Target="Adapter" Name="JobPerConnection">0</Setting>
+    <Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting>
+    <Setting Target="Adapter" Name="StayConnected">600</Setting>
+  </Item>
+  <Item Name="fax_out_mdm" Category="Blue,Tier:1,Beta" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Adapter" Name="IPAddress">10.21.190.22</Setting>
+    <Setting Target="Adapter" Name="Port">27687</Setting>
+  </Item>
+  <Item Name="finance_in_dft" Category="Yellow,Tier:6,Alpha" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting>
+    <Setting Target="Adapter" Name="Port">51774</Setting>
+    <Setting Target="Host" Name="AlertOnError">1</Setting>
+    <Setting Target="Host" Name="ArchiveIO">0</Setting>
+    <Setting Target="Host" Name="InactivityTimeout">300</Setting>
+    <Setting Target="Host" Name="SaveReplies">None</Setting>
+    <Setting Target="Adapter" Name="AllowedIPAddresses"></Setting>
+    <Setting Target="Adapter" Name="JobPerConnection">1</Setting>
+    <Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting>
+    <Setting Target="Adapter" Name="StayConnected">300</Setting>
+  </Item>
+  <Item Name="finance_out_dft" Category="Red,Tier:5,Delta" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Adapter" Name="IPAddress">10.68.182.214</Setting>
+    <Setting Target="Adapter" Name="Port">10010</Setting>
+  </Item>
+  <Item Name="hemodialysis_in_oru" Category="Green,Tier:1,Delta" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting>
+    <Setting Target="Adapter" Name="Port">58866</Setting>
+    <Setting Target="Host" Name="AlertOnError">1</Setting>
+    <Setting Target="Host" Name="ArchiveIO">0</Setting>
+    <Setting Target="Host" Name="InactivityTimeout">300</Setting>
+    <Setting Target="Host" Name="SaveReplies">IndexNotOKs</Setting>
+    <Setting Target="Adapter" Name="AllowedIPAddresses"></Setting>
+    <Setting Target="Adapter" Name="JobPerConnection">1</Setting>
+    <Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting>
+    <Setting Target="Adapter" Name="StayConnected">300</Setting>
+  </Item>
+  <Item Name="hemodialysis_out_orm" Category="Purple,Tier:3,Epsilon" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Adapter" Name="IPAddress">192.168.92.43</Setting>
+    <Setting Target="Adapter" Name="Port">37282</Setting>
+  </Item>
+  <Item Name="hl7router_in_oru" Category="Purple,Tier:4,Alpha" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="This is a random comment." LogTraceEvents="false" Schedule="">
+    <Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting>
+    <Setting Target="Adapter" Name="Port">57236</Setting>
+    <Setting Target="Host" Name="AlertOnError">1</Setting>
+    <Setting Target="Host" Name="ArchiveIO">1</Setting>
+    <Setting Target="Host" Name="InactivityTimeout">300</Setting>
+    <Setting Target="Host" Name="SaveReplies">None</Setting>
+    <Setting Target="Adapter" Name="AllowedIPAddresses"></Setting>
+    <Setting Target="Adapter" Name="JobPerConnection">0</Setting>
+    <Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting>
+    <Setting Target="Adapter" Name="StayConnected">300</Setting>
+  </Item>
+  <Item Name="hl7router_out_orm" Category="Blue,Tier:3,Alpha" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="false" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Adapter" Name="IPAddress">192.168.227.197</Setting>
+    <Setting Target="Adapter" Name="Port">30389</Setting>
+  </Item>
+  <Item Name="hospice_in_adt" Category="Green,Tier:3,Zeta" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting>
+    <Setting Target="Adapter" Name="Port">48024</Setting>
+    <Setting Target="Host" Name="AlertOnError">1</Setting>
+    <Setting Target="Host" Name="ArchiveIO">0</Setting>
+    <Setting Target="Host" Name="InactivityTimeout"></Setting>
+    <Setting Target="Host" Name="SaveReplies">NotOKs</Setting>
+    <Setting Target="Adapter" Name="AllowedIPAddresses"></Setting>
+    <Setting Target="Adapter" Name="JobPerConnection">0</Setting>
+    <Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting>
+    <Setting Target="Adapter" Name="StayConnected">600</Setting>
+  </Item>
+  <Item Name="hospice_out_adt" Category="Orange,Tier:2,Delta" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="This will be decommissioned" LogTraceEvents="false" Schedule="">
+    <Setting Target="Adapter" Name="IPAddress">10.243.141.163</Setting>
+    <Setting Target="Adapter" Name="Port">62452</Setting>
+  </Item>
+  <Item Name="immunization_in_vxu" Category="Purple,Tier:2,Epsilon" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting>
+    <Setting Target="Adapter" Name="Port">44446</Setting>
+    <Setting Target="Host" Name="AlertOnError">1</Setting>
+    <Setting Target="Host" Name="ArchiveIO">0</Setting>
+    <Setting Target="Host" Name="InactivityTimeout">300</Setting>
+    <Setting Target="Host" Name="SaveReplies">NotOKs</Setting>
+    <Setting Target="Adapter" Name="AllowedIPAddresses"></Setting>
+    <Setting Target="Adapter" Name="JobPerConnection">1</Setting>
+    <Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting>
+    <Setting Target="Adapter" Name="StayConnected">600</Setting>
+  </Item>
+  <Item Name="immunization_out_vxu" Category="Orange,Tier:4,Beta" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Adapter" Name="IPAddress">192.168.120.158</Setting>
+    <Setting Target="Adapter" Name="Port">59865</Setting>
+  </Item>
+  <Item Name="inpatient_in_adt" Category="Green,Tier:5,Beta" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Host" Name="MessageSchemaCategory">2.1</Setting>
+    <Setting Target="Adapter" Name="Port">62720</Setting>
+    <Setting Target="Host" Name="AlertOnError">0</Setting>
+    <Setting Target="Host" Name="ArchiveIO">0</Setting>
+    <Setting Target="Host" Name="InactivityTimeout">300</Setting>
+    <Setting Target="Host" Name="SaveReplies">NotOKs</Setting>
+    <Setting Target="Adapter" Name="AllowedIPAddresses"></Setting>
+    <Setting Target="Adapter" Name="JobPerConnection">1</Setting>
+    <Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting>
+    <Setting Target="Adapter" Name="StayConnected">300</Setting>
+  </Item>
+  <Item Name="inpatient_out_adt" Category="Yellow,Tier:5,Zeta" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Adapter" Name="IPAddress">10.210.115.111</Setting>
+    <Setting Target="Adapter" Name="Port">49636</Setting>
+  </Item>
+  <Item Name="insurer_in_dft" Category="Purple,Tier:4,Epsilon" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="false" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Host" Name="MessageSchemaCategory">2.1</Setting>
+    <Setting Target="Adapter" Name="Port">33314</Setting>
+    <Setting Target="Host" Name="AlertOnError">1</Setting>
+    <Setting Target="Host" Name="ArchiveIO">0</Setting>
+    <Setting Target="Host" Name="InactivityTimeout">300</Setting>
+    <Setting Target="Host" Name="SaveReplies">None</Setting>
+    <Setting Target="Adapter" Name="AllowedIPAddresses"></Setting>
+    <Setting Target="Adapter" Name="JobPerConnection">1</Setting>
+    <Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting>
+    <Setting Target="Adapter" Name="StayConnected">300</Setting>
+  </Item>
+  <Item Name="insurer_out_dft" Category="Orange,Tier:4,Beta" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Adapter" Name="IPAddress">172.25.102.72</Setting>
+    <Setting Target="Adapter" Name="Port">48115</Setting>
+  </Item>
+  <Item Name="interface_engine_in_ack" Category="Orange,Tier:2,Gamma" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="This will be decommissioned" LogTraceEvents="false" Schedule="">
+    <Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting>
+    <Setting Target="Adapter" Name="Port">33735</Setting>
+    <Setting Target="Host" Name="AlertOnError">0</Setting>
+    <Setting Target="Host" Name="ArchiveIO">0</Setting>
+    <Setting Target="Host" Name="InactivityTimeout">300</Setting>
+    <Setting Target="Host" Name="SaveReplies">NotOKs</Setting>
+    <Setting Target="Adapter" Name="AllowedIPAddresses"></Setting>
+    <Setting Target="Adapter" Name="JobPerConnection">0</Setting>
+    <Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting>
+    <Setting Target="Adapter" Name="StayConnected">300</Setting>
+  </Item>
+  <Item Name="interface_engine_out_ack" Category="Blue,Tier:1,Gamma" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Adapter" Name="IPAddress">10.148.238.166</Setting>
+    <Setting Target="Adapter" Name="Port">41343</Setting>
+  </Item>
+  <Item Name="kiosk_in_adt" Category="Orange,Tier:1,Gamma" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting>
+    <Setting Target="Adapter" Name="Port">32092</Setting>
+    <Setting Target="Host" Name="AlertOnError">1</Setting>
+    <Setting Target="Host" Name="ArchiveIO">0</Setting>
+    <Setting Target="Host" Name="InactivityTimeout">300</Setting>
+    <Setting Target="Host" Name="SaveReplies">None</Setting>
+    <Setting Target="Adapter" Name="AllowedIPAddresses">192.168.93.182</Setting>
+    <Setting Target="Adapter" Name="JobPerConnection">0</Setting>
+    <Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting>
+    <Setting Target="Adapter" Name="StayConnected">300</Setting>
+  </Item>
+  <Item Name="kiosk_out_adt" Category="Red,Tier:6,Beta" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Adapter" Name="IPAddress">192.168.93.182</Setting>
+    <Setting Target="Adapter" Name="Port">26006</Setting>
+  </Item>
+  <Item Name="lab_analyzer_in_oru" Category="Green,Tier:1,Alpha" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting>
+    <Setting Target="Adapter" Name="Port">25564</Setting>
+    <Setting Target="Host" Name="AlertOnError">1</Setting>
+    <Setting Target="Host" Name="ArchiveIO">0</Setting>
+    <Setting Target="Host" Name="InactivityTimeout">300</Setting>
+    <Setting Target="Host" Name="SaveReplies">NotOKs</Setting>
+    <Setting Target="Adapter" Name="AllowedIPAddresses">10.179.232.3</Setting>
+    <Setting Target="Adapter" Name="JobPerConnection">0</Setting>
+    <Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting>
+    <Setting Target="Adapter" Name="StayConnected">300</Setting>
+  </Item>
+  <Item Name="lab_analyzer_out_orm" Category="Red,Tier:2,Epsilon" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Adapter" Name="IPAddress">10.179.232.3</Setting>
+    <Setting Target="Adapter" Name="Port">42526</Setting>
+  </Item>
+  <Item Name="labcorp_in_oru" Category="Blue,Tier:4,Beta" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting>
+    <Setting Target="Adapter" Name="Port">12751</Setting>
+    <Setting Target="Host" Name="AlertOnError">1</Setting>
+    <Setting Target="Host" Name="ArchiveIO">0</Setting>
+    <Setting Target="Host" Name="InactivityTimeout">300</Setting>
+    <Setting Target="Host" Name="SaveReplies">None</Setting>
+    <Setting Target="Adapter" Name="AllowedIPAddresses"></Setting>
+    <Setting Target="Adapter" Name="JobPerConnection">1</Setting>
+    <Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting>
+    <Setting Target="Adapter" Name="StayConnected">300</Setting>
+  </Item>
+  <Item Name="labcorp_out_oru" Category="Green,Tier:6,Epsilon" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Adapter" Name="IPAddress">192.168.227.248</Setting>
+    <Setting Target="Adapter" Name="Port">51331</Setting>
+  </Item>
+  <Item Name="meddispense_in_rds" Category="Orange,Tier:4,Zeta" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="true" Schedule="">
+    <Setting Target="Host" Name="MessageSchemaCategory">2.1</Setting>
+    <Setting Target="Adapter" Name="Port">44555</Setting>
+    <Setting Target="Host" Name="AlertOnError">1</Setting>
+    <Setting Target="Host" Name="ArchiveIO">0</Setting>
+    <Setting Target="Host" Name="InactivityTimeout">300</Setting>
+    <Setting Target="Host" Name="SaveReplies">None</Setting>
+    <Setting Target="Adapter" Name="AllowedIPAddresses"></Setting>
+    <Setting Target="Adapter" Name="JobPerConnection">1</Setting>
+    <Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting>
+    <Setting Target="Adapter" Name="StayConnected">300</Setting>
+  </Item>
+  <Item Name="meddispense_out_rds" Category="Orange,Tier:5,Epsilon" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Adapter" Name="IPAddress">10.248.67.232</Setting>
+    <Setting Target="Adapter" Name="Port">42526</Setting>
+  </Item>
+  <Item Name="meditech_in_dft" Category="Purple,Tier:1,Delta" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting>
+    <Setting Target="Adapter" Name="Port">24735</Setting>
+    <Setting Target="Host" Name="AlertOnError">1</Setting>
+    <Setting Target="Host" Name="ArchiveIO">0</Setting>
+    <Setting Target="Host" Name="InactivityTimeout">300</Setting>
+    <Setting Target="Host" Name="SaveReplies">None</Setting>
+    <Setting Target="Adapter" Name="AllowedIPAddresses">172.16.29.192</Setting>
+    <Setting Target="Adapter" Name="JobPerConnection">1</Setting>
+    <Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting>
+    <Setting Target="Adapter" Name="StayConnected">300</Setting>
+  </Item>
+  <Item Name="meditech_out_dft" Category="Blue,Tier:1,Zeta" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Adapter" Name="IPAddress">172.16.29.192</Setting>
+    <Setting Target="Adapter" Name="Port">23506</Setting>
+  </Item>
+  <Item Name="microbiology_in_oru" Category="Blue,Tier:4,Gamma" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="This is a random comment." LogTraceEvents="false" Schedule="">
+    <Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting>
+    <Setting Target="Adapter" Name="Port">41117</Setting>
+    <Setting Target="Host" Name="AlertOnError">1</Setting>
+    <Setting Target="Host" Name="ArchiveIO">0</Setting>
+    <Setting Target="Host" Name="InactivityTimeout">300</Setting>
+    <Setting Target="Host" Name="SaveReplies">None</Setting>
+    <Setting Target="Adapter" Name="AllowedIPAddresses"></Setting>
+    <Setting Target="Adapter" Name="JobPerConnection">1</Setting>
+    <Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting>
+    <Setting Target="Adapter" Name="StayConnected">300</Setting>
+  </Item>
+  <Item Name="microbiology_out_orm" Category="Yellow,Tier:4,Beta" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Adapter" Name="IPAddress">192.168.4.121</Setting>
+    <Setting Target="Adapter" Name="Port">36334</Setting>
+  </Item>
+  <Item Name="nursecall_in_evt" Category="Purple,Tier:3,Delta" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="true" Schedule="">
+    <Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting>
+    <Setting Target="Adapter" Name="Port">61627</Setting>
+    <Setting Target="Host" Name="AlertOnError">1</Setting>
+    <Setting Target="Host" Name="ArchiveIO">0</Setting>
+    <Setting Target="Host" Name="InactivityTimeout">300</Setting>
+    <Setting Target="Host" Name="SaveReplies">None</Setting>
+    <Setting Target="Adapter" Name="AllowedIPAddresses"></Setting>
+    <Setting Target="Adapter" Name="JobPerConnection">1</Setting>
+    <Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting>
+    <Setting Target="Adapter" Name="StayConnected">300</Setting>
+  </Item>
+  <Item Name="nursecall_out_evt" Category="Green,Tier:4,Delta" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Adapter" Name="IPAddress">10.84.234.112</Setting>
+    <Setting Target="Adapter" Name="Port">44967</Setting>
+  </Item>
+  <Item Name="obsmon_in_oru" Category="Orange,Tier:6,Gamma" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting>
+    <Setting Target="Adapter" Name="Port">2543</Setting>
+    <Setting Target="Host" Name="AlertOnError">1</Setting>
+    <Setting Target="Host" Name="ArchiveIO">0</Setting>
+    <Setting Target="Host" Name="InactivityTimeout">300</Setting>
+    <Setting Target="Host" Name="SaveReplies">NotOKs</Setting>
+    <Setting Target="Adapter" Name="AllowedIPAddresses">172.28.223.169</Setting>
+    <Setting Target="Adapter" Name="JobPerConnection">0</Setting>
+    <Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting>
+    <Setting Target="Adapter" Name="StayConnected">600</Setting>
+  </Item>
+  <Item Name="obsmon_out_oru" Category="Purple,Tier:4,Zeta" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Adapter" Name="IPAddress">172.28.223.169</Setting>
+    <Setting Target="Adapter" Name="Port">17069</Setting>
+  </Item>
+  <Item Name="outreach_in_orm" Category="Purple,Tier:5,Delta" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting>
+    <Setting Target="Adapter" Name="Port">10955</Setting>
+    <Setting Target="Host" Name="AlertOnError">1</Setting>
+    <Setting Target="Host" Name="ArchiveIO">0</Setting>
+    <Setting Target="Host" Name="InactivityTimeout">0</Setting>
+    <Setting Target="Host" Name="SaveReplies">None</Setting>
+    <Setting Target="Adapter" Name="AllowedIPAddresses"></Setting>
+    <Setting Target="Adapter" Name="JobPerConnection">1</Setting>
+    <Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting>
+    <Setting Target="Adapter" Name="StayConnected">300</Setting>
+  </Item>
+  <Item Name="outreach_out_oru" Category="Purple,Tier:3,Gamma" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Adapter" Name="IPAddress">10.201.244.175</Setting>
+    <Setting Target="Adapter" Name="Port">63624</Setting>
+  </Item>
+  <Item Name="pacs_in_orm" Category="Yellow,Tier:6,Beta" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="This will be decommissioned" LogTraceEvents="false" Schedule="">
+    <Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting>
+    <Setting Target="Adapter" Name="Port">23713</Setting>
+    <Setting Target="Host" Name="AlertOnError">1</Setting>
+    <Setting Target="Host" Name="ArchiveIO">1</Setting>
+    <Setting Target="Host" Name="InactivityTimeout">300</Setting>
+    <Setting Target="Host" Name="SaveReplies">IndexNotOKs</Setting>
+    <Setting Target="Adapter" Name="AllowedIPAddresses"></Setting>
+    <Setting Target="Adapter" Name="JobPerConnection">1</Setting>
+    <Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting>
+    <Setting Target="Adapter" Name="StayConnected">300</Setting>
+  </Item>
+  <Item Name="pacs_out_oru" Category="Orange,Tier:4,Zeta" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Adapter" Name="IPAddress">10.17.221.204</Setting>
+    <Setting Target="Adapter" Name="Port">53668</Setting>
+  </Item>
+  <Item Name="pathology_in_oru" Category="Purple,Tier:3,Alpha" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Host" Name="MessageSchemaCategory">2.1</Setting>
+    <Setting Target="Adapter" Name="Port">61973</Setting>
+    <Setting Target="Host" Name="AlertOnError">1</Setting>
+    <Setting Target="Host" Name="ArchiveIO">0</Setting>
+    <Setting Target="Host" Name="InactivityTimeout">300</Setting>
+    <Setting Target="Host" Name="SaveReplies">None</Setting>
+    <Setting Target="Adapter" Name="AllowedIPAddresses">10.130.154.89</Setting>
+    <Setting Target="Adapter" Name="JobPerConnection">0</Setting>
+    <Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting>
+    <Setting Target="Adapter" Name="StayConnected"></Setting>
+  </Item>
+  <Item Name="pathology_out_oru" Category="Green,Tier:4,Epsilon" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="false" Foreground="false" Comment="This will be decommissioned" LogTraceEvents="true" Schedule="">
+    <Setting Target="Adapter" Name="IPAddress">10.130.154.89</Setting>
+    <Setting Target="Adapter" Name="Port">34805</Setting>
+  </Item>
+  <Item Name="patientportal_in_adt" Category="Purple,Tier:6,Zeta" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Host" Name="MessageSchemaCategory">2.1</Setting>
+    <Setting Target="Adapter" Name="Port">49969</Setting>
+    <Setting Target="Host" Name="AlertOnError">1</Setting>
+    <Setting Target="Host" Name="ArchiveIO">0</Setting>
+    <Setting Target="Host" Name="InactivityTimeout"></Setting>
+    <Setting Target="Host" Name="SaveReplies">NotOKs</Setting>
+    <Setting Target="Adapter" Name="AllowedIPAddresses">172.23.254.54</Setting>
+    <Setting Target="Adapter" Name="JobPerConnection">1</Setting>
+    <Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting>
+    <Setting Target="Adapter" Name="StayConnected">300</Setting>
+  </Item>
+  <Item Name="patientportal_out_adt" Category="Orange,Tier:6,Delta" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="This is a random comment." LogTraceEvents="false" Schedule="">
+    <Setting Target="Adapter" Name="IPAddress">172.23.254.54</Setting>
+    <Setting Target="Adapter" Name="Port">58093</Setting>
+  </Item>
+  <Item Name="pharmacy_in_rde" Category="Purple,Tier:5,Gamma" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="true" Schedule="">
+    <Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting>
+    <Setting Target="Adapter" Name="Port">5120</Setting>
+    <Setting Target="Host" Name="AlertOnError">1</Setting>
+    <Setting Target="Host" Name="ArchiveIO">0</Setting>
+    <Setting Target="Host" Name="InactivityTimeout">300</Setting>
+    <Setting Target="Host" Name="SaveReplies">NotOKs</Setting>
+    <Setting Target="Adapter" Name="AllowedIPAddresses"></Setting>
+    <Setting Target="Adapter" Name="JobPerConnection">1</Setting>
+    <Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting>
+    <Setting Target="Adapter" Name="StayConnected">300</Setting>
+  </Item>
+  <Item Name="pharmacy_in_rxo" Category="Green,Tier:2,Delta" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting>
+    <Setting Target="Adapter" Name="Port">59753</Setting>
+    <Setting Target="Host" Name="AlertOnError">1</Setting>
+    <Setting Target="Host" Name="ArchiveIO">1</Setting>
+    <Setting Target="Host" Name="InactivityTimeout">300</Setting>
+    <Setting Target="Host" Name="SaveReplies">NotOKs</Setting>
+    <Setting Target="Adapter" Name="AllowedIPAddresses"></Setting>
+    <Setting Target="Adapter" Name="JobPerConnection">0</Setting>
+    <Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting>
+    <Setting Target="Adapter" Name="StayConnected"></Setting>
+  </Item>
+  <Item Name="pharmacy_out_rde" Category="Blue,Tier:4,Gamma" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Adapter" Name="IPAddress">192.168.236.145</Setting>
+    <Setting Target="Adapter" Name="Port">21751</Setting>
+  </Item>
+  <Item Name="pharmacy_out_rxo" Category="Blue,Tier:3,Delta" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="This is a random comment." LogTraceEvents="false" Schedule="">
+    <Setting Target="Adapter" Name="IPAddress">192.168.236.145</Setting>
+    <Setting Target="Adapter" Name="Port">42116</Setting>
+  </Item>
+  <Item Name="publichealth_in_vxu" Category="Orange,Tier:1,Epsilon" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="This will be decommissioned" LogTraceEvents="false" Schedule="">
+    <Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting>
+    <Setting Target="Adapter" Name="Port">13365</Setting>
+    <Setting Target="Host" Name="AlertOnError">1</Setting>
+    <Setting Target="Host" Name="ArchiveIO">0</Setting>
+    <Setting Target="Host" Name="InactivityTimeout">0</Setting>
+    <Setting Target="Host" Name="SaveReplies">NotOKs</Setting>
+    <Setting Target="Adapter" Name="AllowedIPAddresses"></Setting>
+    <Setting Target="Adapter" Name="JobPerConnection">0</Setting>
+    <Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting>
+    <Setting Target="Adapter" Name="StayConnected"></Setting>
+  </Item>
+  <Item Name="publichealth_out_ack" Category="Purple,Tier:4,Zeta" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="This is a random comment." LogTraceEvents="false" Schedule="">
+    <Setting Target="Adapter" Name="IPAddress">172.26.126.245</Setting>
+    <Setting Target="Adapter" Name="Port">18332</Setting>
+  </Item>
+  <Item Name="quality_in_oru" Category="Red,Tier:3,Zeta" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting>
+    <Setting Target="Adapter" Name="Port">58968</Setting>
+    <Setting Target="Host" Name="AlertOnError">1</Setting>
+    <Setting Target="Host" Name="ArchiveIO">0</Setting>
+    <Setting Target="Host" Name="InactivityTimeout">300</Setting>
+    <Setting Target="Host" Name="SaveReplies">NotOKs</Setting>
+    <Setting Target="Adapter" Name="AllowedIPAddresses"></Setting>
+    <Setting Target="Adapter" Name="JobPerConnection">0</Setting>
+    <Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting>
+    <Setting Target="Adapter" Name="StayConnected">0</Setting>
+  </Item>
+  <Item Name="quality_out_oru" Category="Orange,Tier:6,Zeta" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Adapter" Name="IPAddress">192.168.96.140</Setting>
+    <Setting Target="Adapter" Name="Port">50210</Setting>
+  </Item>
+  <Item Name="radiology_in_orm" Category="Red,Tier:5,Delta" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="true" Schedule="">
+    <Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting>
+    <Setting Target="Adapter" Name="Port">17908</Setting>
+    <Setting Target="Host" Name="AlertOnError">0</Setting>
+    <Setting Target="Host" Name="ArchiveIO">0</Setting>
+    <Setting Target="Host" Name="InactivityTimeout">300</Setting>
+    <Setting Target="Host" Name="SaveReplies">None</Setting>
+    <Setting Target="Adapter" Name="AllowedIPAddresses"></Setting>
+    <Setting Target="Adapter" Name="JobPerConnection">0</Setting>
+    <Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting>
+    <Setting Target="Adapter" Name="StayConnected">300</Setting>
+  </Item>
+  <Item Name="radiology_out_oru" Category="Yellow,Tier:4,Gamma" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Adapter" Name="IPAddress">192.168.251.25</Setting>
+    <Setting Target="Adapter" Name="Port">58882</Setting>
+  </Item>
+  <Item Name="referral_in_ref" Category="Red,Tier:2,Beta" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Host" Name="MessageSchemaCategory">2.1</Setting>
+    <Setting Target="Adapter" Name="Port">39249</Setting>
+    <Setting Target="Host" Name="AlertOnError">1</Setting>
+    <Setting Target="Host" Name="ArchiveIO">0</Setting>
+    <Setting Target="Host" Name="InactivityTimeout">300</Setting>
+    <Setting Target="Host" Name="SaveReplies">NotOKs</Setting>
+    <Setting Target="Adapter" Name="AllowedIPAddresses">172.26.74.52</Setting>
+    <Setting Target="Adapter" Name="JobPerConnection">1</Setting>
+    <Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting>
+    <Setting Target="Adapter" Name="StayConnected">300</Setting>
+  </Item>
+  <Item Name="referral_out_ref" Category="Orange,Tier:6,Epsilon" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Adapter" Name="IPAddress">172.26.74.52</Setting>
+    <Setting Target="Adapter" Name="Port">53862</Setting>
+  </Item>
+  <Item Name="registration_in_adt" Category="Yellow,Tier:3,Gamma" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="false" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting>
+    <Setting Target="Adapter" Name="Port">51687</Setting>
+    <Setting Target="Host" Name="AlertOnError">0</Setting>
+    <Setting Target="Host" Name="ArchiveIO">0</Setting>
+    <Setting Target="Host" Name="InactivityTimeout">300</Setting>
+    <Setting Target="Host" Name="SaveReplies">None</Setting>
+    <Setting Target="Adapter" Name="AllowedIPAddresses">172.26.47.110</Setting>
+    <Setting Target="Adapter" Name="JobPerConnection">0</Setting>
+    <Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting>
+    <Setting Target="Adapter" Name="StayConnected"></Setting>
+  </Item>
+  <Item Name="registration_out_adt" Category="Yellow,Tier:2,Alpha" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="This will be decommissioned" LogTraceEvents="false" Schedule="">
+    <Setting Target="Adapter" Name="IPAddress">172.26.47.110</Setting>
+    <Setting Target="Adapter" Name="Port">34180</Setting>
+  </Item>
+  <Item Name="rehab_in_adt" Category="Red,Tier:4,Zeta" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting>
+    <Setting Target="Adapter" Name="Port">36973</Setting>
+    <Setting Target="Host" Name="AlertOnError">1</Setting>
+    <Setting Target="Host" Name="ArchiveIO">0</Setting>
+    <Setting Target="Host" Name="InactivityTimeout">300</Setting>
+    <Setting Target="Host" Name="SaveReplies">None</Setting>
+    <Setting Target="Adapter" Name="AllowedIPAddresses"></Setting>
+    <Setting Target="Adapter" Name="JobPerConnection">0</Setting>
+    <Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting>
+    <Setting Target="Adapter" Name="StayConnected">300</Setting>
+  </Item>
+  <Item Name="rehab_out_adt" Category="Red,Tier:6,Epsilon" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Adapter" Name="IPAddress">192.168.7.143</Setting>
+    <Setting Target="Adapter" Name="Port">27285</Setting>
+  </Item>
+  <Item Name="ris_in_orm" Category="Red,Tier:4,Epsilon" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting>
+    <Setting Target="Adapter" Name="Port">24536</Setting>
+    <Setting Target="Host" Name="AlertOnError">1</Setting>
+    <Setting Target="Host" Name="ArchiveIO">0</Setting>
+    <Setting Target="Host" Name="InactivityTimeout">300</Setting>
+    <Setting Target="Host" Name="SaveReplies">NotOKs</Setting>
+    <Setting Target="Adapter" Name="AllowedIPAddresses"></Setting>
+    <Setting Target="Adapter" Name="JobPerConnection">0</Setting>
+    <Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting>
+    <Setting Target="Adapter" Name="StayConnected">600</Setting>
+  </Item>
+  <Item Name="ris_out_oru" Category="Blue,Tier:3,Epsilon" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="false" Foreground="false" Comment="This will be decommissioned" LogTraceEvents="false" Schedule="">
+    <Setting Target="Adapter" Name="IPAddress">172.25.44.49</Setting>
+    <Setting Target="Adapter" Name="Port">54167</Setting>
+  </Item>
+  <Item Name="scheduling_in_siu" Category="Purple,Tier:4,Alpha" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting>
+    <Setting Target="Adapter" Name="Port">11400</Setting>
+    <Setting Target="Host" Name="AlertOnError">1</Setting>
+    <Setting Target="Host" Name="ArchiveIO">0</Setting>
+    <Setting Target="Host" Name="InactivityTimeout">300</Setting>
+    <Setting Target="Host" Name="SaveReplies">All</Setting>
+    <Setting Target="Adapter" Name="AllowedIPAddresses"></Setting>
+    <Setting Target="Adapter" Name="JobPerConnection">1</Setting>
+    <Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting>
+    <Setting Target="Adapter" Name="StayConnected"></Setting>
+  </Item>
+  <Item Name="scheduling_out_siu" Category="Yellow,Tier:6,Epsilon" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="This is a random comment." LogTraceEvents="false" Schedule="">
+    <Setting Target="Adapter" Name="IPAddress">192.168.98.76</Setting>
+    <Setting Target="Adapter" Name="Port">18826</Setting>
+  </Item>
+  <Item Name="telehealth_in_siu" Category="Red,Tier:3,Gamma" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting>
+    <Setting Target="Adapter" Name="Port">48923</Setting>
+    <Setting Target="Host" Name="AlertOnError">1</Setting>
+    <Setting Target="Host" Name="ArchiveIO">0</Setting>
+    <Setting Target="Host" Name="InactivityTimeout">300</Setting>
+    <Setting Target="Host" Name="SaveReplies">None</Setting>
+    <Setting Target="Adapter" Name="AllowedIPAddresses"></Setting>
+    <Setting Target="Adapter" Name="JobPerConnection">1</Setting>
+    <Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting>
+    <Setting Target="Adapter" Name="StayConnected">300</Setting>
+  </Item>
+  <Item Name="telehealth_out_adt" Category="Blue,Tier:2,Gamma" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule="">
+    <Setting Target="Adapter" Name="IPAddress">10.28.128.116</Setting>
+    <Setting Target="Adapter" Name="Port">42456</Setting>
+  </Item>
+</Production>
+]]></Data>
+</XData>
+</Class>
+
+
+<Class name="DEMO.Production.RoutingRule">
+<Description>
+</Description>
+<Super>Ens.Rule.Definition</Super>
+<TimeChanged>67536,28070.524195302</TimeChanged>
+<TimeCreated>67536,28070.514836672</TimeCreated>
+
+<Parameter name="RuleAssistClass">
+<Default>EnsLib.HL7.MsgRouter.RuleAssist</Default>
+</Parameter>
+
+<XData name="RuleDefinition">
+<XMLNamespace>http://www.intersystems.com/rule</XMLNamespace>
+<Data><![CDATA[
+<ruleDefinition alias="" context="EnsLib.HL7.MsgRouter.RoutingEngine" production="DEMO.Production">
+<ruleSet name="" effectiveBegin="" effectiveEnd="">
+<rule name="">
+<constraint name="source" value="HL7FileService"></constraint>
+<when condition="1" comment="">
+<send transform="" target="HL7FileOperation"></send>
+</when>
+</rule>
+</ruleSet>
+</ruleDefinition>
+]]></Data>
+</XData>
+</Class>
+
+
+<Project name="EnsExportProduction_2025-11-27 07-53-39_912+0" LastModified="2025-11-27 07:53:46.037709627">
+  <ProjectDescription>Studio Project generated from Production 'DEMO.Production' at 2025-11-27 07:53:39.912 UTC</ProjectDescription>
+  <Items>
+    <ProjectItem name="DEMO.Production" type="CLS"></ProjectItem>
+    <ProjectItem name="DEMO.Production.AlertRule" type="CLS"></ProjectItem>
+    <ProjectItem name="DEMO.Production.RoutingRule" type="CLS"></ProjectItem>
+    <ProjectItem name="EnsExportNotes.EnsExportProduction_2025-11-27 07-53-39_912+0.PTD" type="PTD"></ProjectItem>
+  </Items>
+</Project>
+
+
+<Document name="EnsExportNotes.EnsExportProduction_2025-11-27 07-53-39_912+0.PTD"><ProjectTextDocument name="EnsExportNotes.EnsExportProduction_2025-11-27 07-53-39_912+0" description="Export Notes for export EnsExportProduction_2025-11-27 07-53-39_912+0">
+<![CDATA[<Deployment>
+<Creation>
+<Machine>81043673F3B4</Machine>
+<Instance>IRIS</Instance>
+<Namespace>DEMO</Namespace>
+<SourceProduction>DEMO.Production</SourceProduction>
+<Username>SuperUser</Username>
+<UTC>2025-11-27 07:53:46.036</UTC>
+</Creation>
+<Notes>
+</Notes>
+<Contents>
+<ExportProject>EnsExportProduction_2025-11-27 07-53-39_912+0</ExportProject>
+<Item num="1">DEMO.Production.AlertRule.CLS</Item>
+<Item num="2">DEMO.Production.CLS</Item>
+<Item num="3">DEMO.Production.RoutingRule.CLS</Item>
+</Contents>
+<ProductionClassInExport>DEMO.Production</ProductionClassInExport>
+</Deployment>
+
+]]></ProjectTextDocument>
+</Document></Export>

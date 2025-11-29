@@ -1,0 +1,733 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Export generator="IRIS" version="26" zv="IRIS for UNIX (Ubuntu Server LTS for ARM64 Containers) 2025.1 (Build 230.2U)" ts="2025-11-22 15:54:02">
+<Project name="EnsExportItem_2025-11-22 15-53-50_293+0" LastModified="2025-11-22 15:54:02.064571503">
+  <ProjectDescription>Studio Project generated starting from Production Configuration Item 'User.Production : service_name_Router' at 2025-11-22 15:53:50.293 UTC</ProjectDescription>
+  <Items>
+    <ProjectItem name="Settings:epic_in_adt.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:epic_out_adt.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:cerner_in_orm.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:cerner_out_orm.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:labcorp_in_oru.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:labcorp_out_oru.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:meditech_in_dft.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:meditech_out_dft.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:radiology_in_orm.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:radiology_out_oru.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:pharmacy_in_rde.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:pharmacy_out_rde.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:billing_in_dft.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:billing_out_dft.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:scheduling_in_siu.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:scheduling_out_siu.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:registration_in_adt.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:registration_out_adt.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:allscripts_in_orm.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:allscripts_out_orm.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:pathology_in_oru.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:pathology_out_oru.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:pacs_in_orm.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:pacs_out_oru.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:cardiology_in_oru.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:cardiology_out_orm.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:hemodialysis_in_oru.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:hemodialysis_out_orm.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:ed_in_adt.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:ed_out_adt.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:ambulatory_in_adt.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:ambulatory_out_adt.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:inpatient_in_adt.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:inpatient_out_adt.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:interface_engine_in_ack.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:interface_engine_out_ack.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:ris_in_orm.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:ris_out_oru.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:lab_analyzer_in_oru.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:lab_analyzer_out_orm.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:microbiology_in_oru.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:microbiology_out_orm.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:anesthesia_in_orm.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:anesthesia_out_orm.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:bloodbank_in_oru.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:bloodbank_out_orm.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:pharmacy_in_rxo.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:pharmacy_out_rxo.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:dicom_in_orm.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:dicom_out_orm.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:ehrsuite_in_adt.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:ehrsuite_out_adt.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:hl7router_in_oru.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:hl7router_out_orm.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:nursecall_in_evt.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:nursecall_out_evt.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:telehealth_in_siu.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:telehealth_out_adt.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:quality_in_oru.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:quality_out_oru.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:immunization_in_vxu.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:immunization_out_vxu.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:publichealth_in_vxu.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:publichealth_out_ack.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:meddispense_in_rds.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:meddispense_out_rds.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:device_in_mdm.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:device_out_mdm.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:document_in_mdm.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:document_out_mdm.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:fax_in_mdm.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:fax_out_mdm.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:referral_in_ref.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:referral_out_ref.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:patientportal_in_adt.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:patientportal_out_adt.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:kiosk_in_adt.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:kiosk_out_adt.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:bedboard_in_adt.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:bedboard_out_adt.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:obsmon_in_oru.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:obsmon_out_oru.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:ehr_in_orm.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:ehr_out_oru.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:insurer_in_dft.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:insurer_out_dft.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:claims_in_dft.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:claims_out_dft.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:finance_in_dft.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:finance_out_dft.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:discharge_in_mdm.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:discharge_out_mdm.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:consent_in_mdm.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:consent_out_mdm.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:hospice_in_adt.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:hospice_out_adt.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:rehab_in_adt.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:rehab_out_adt.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:outreach_in_orm.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="Settings:outreach_out_oru.PTD" type="PTD"></ProjectItem>
+    <ProjectItem name="EnsExportNotes.EnsExportItem_2025-11-22 15-53-50_293+0.PTD" type="PTD"></ProjectItem>
+  </Items>
+</Project>
+
+
+<Document name="EnsExportNotes.EnsExportItem_2025-11-22 15-53-50_293+0.PTD"><ProjectTextDocument name="EnsExportNotes.EnsExportItem_2025-11-22 15-53-50_293+0" description="Export Notes for export EnsExportItem_2025-11-22 15-53-50_293+0">
+<![CDATA[<Deployment>
+<Creation>
+<Machine>6D4F2ECDC447</Machine>
+<Instance>IRIS</Instance>
+<Namespace>USER</Namespace>
+<SourceProduction>User.Production</SourceProduction>
+<Username>SuperUser</Username>
+<UTC>2025-11-22 15:54:02.063</UTC>
+</Creation>
+<Notes>
+</Notes>
+<Contents>
+<ExportProject>EnsExportItem_2025-11-22 15-53-50_293+0</ExportProject>
+<Item num="1">Settings:epic_in_adt.PTD</Item>
+<Item num="2">Settings:epic_out_adt.PTD</Item>
+<Item num="3">Settings:cerner_in_orm.PTD</Item>
+<Item num="4">Settings:cerner_out_orm.PTD</Item>
+<Item num="5">Settings:labcorp_in_oru.PTD</Item>
+<Item num="6">Settings:labcorp_out_oru.PTD</Item>
+<Item num="7">Settings:meditech_in_dft.PTD</Item>
+<Item num="8">Settings:meditech_out_dft.PTD</Item>
+<Item num="9">Settings:radiology_in_orm.PTD</Item>
+<Item num="10">Settings:radiology_out_oru.PTD</Item>
+<Item num="11">Settings:pharmacy_in_rde.PTD</Item>
+<Item num="12">Settings:pharmacy_out_rde.PTD</Item>
+<Item num="13">Settings:billing_in_dft.PTD</Item>
+<Item num="14">Settings:billing_out_dft.PTD</Item>
+<Item num="15">Settings:scheduling_in_siu.PTD</Item>
+<Item num="16">Settings:scheduling_out_siu.PTD</Item>
+<Item num="17">Settings:registration_in_adt.PTD</Item>
+<Item num="18">Settings:registration_out_adt.PTD</Item>
+<Item num="19">Settings:allscripts_in_orm.PTD</Item>
+<Item num="20">Settings:allscripts_out_orm.PTD</Item>
+<Item num="21">Settings:pathology_in_oru.PTD</Item>
+<Item num="22">Settings:pathology_out_oru.PTD</Item>
+<Item num="23">Settings:pacs_in_orm.PTD</Item>
+<Item num="24">Settings:pacs_out_oru.PTD</Item>
+<Item num="25">Settings:cardiology_in_oru.PTD</Item>
+<Item num="26">Settings:cardiology_out_orm.PTD</Item>
+<Item num="27">Settings:hemodialysis_in_oru.PTD</Item>
+<Item num="28">Settings:hemodialysis_out_orm.PTD</Item>
+<Item num="29">Settings:ed_in_adt.PTD</Item>
+<Item num="30">Settings:ed_out_adt.PTD</Item>
+<Item num="31">Settings:ambulatory_in_adt.PTD</Item>
+<Item num="32">Settings:ambulatory_out_adt.PTD</Item>
+<Item num="33">Settings:inpatient_in_adt.PTD</Item>
+<Item num="34">Settings:inpatient_out_adt.PTD</Item>
+<Item num="35">Settings:interface_engine_in_ack.PTD</Item>
+<Item num="36">Settings:interface_engine_out_ack.PTD</Item>
+<Item num="37">Settings:ris_in_orm.PTD</Item>
+<Item num="38">Settings:ris_out_oru.PTD</Item>
+<Item num="39">Settings:lab_analyzer_in_oru.PTD</Item>
+<Item num="40">Settings:lab_analyzer_out_orm.PTD</Item>
+<Item num="41">Settings:microbiology_in_oru.PTD</Item>
+<Item num="42">Settings:microbiology_out_orm.PTD</Item>
+<Item num="43">Settings:anesthesia_in_orm.PTD</Item>
+<Item num="44">Settings:anesthesia_out_orm.PTD</Item>
+<Item num="45">Settings:bloodbank_in_oru.PTD</Item>
+<Item num="46">Settings:bloodbank_out_orm.PTD</Item>
+<Item num="47">Settings:pharmacy_in_rxo.PTD</Item>
+<Item num="48">Settings:pharmacy_out_rxo.PTD</Item>
+<Item num="49">Settings:dicom_in_orm.PTD</Item>
+<Item num="50">Settings:dicom_out_orm.PTD</Item>
+<Item num="51">Settings:ehrsuite_in_adt.PTD</Item>
+<Item num="52">Settings:ehrsuite_out_adt.PTD</Item>
+<Item num="53">Settings:hl7router_in_oru.PTD</Item>
+<Item num="54">Settings:hl7router_out_orm.PTD</Item>
+<Item num="55">Settings:nursecall_in_evt.PTD</Item>
+<Item num="56">Settings:nursecall_out_evt.PTD</Item>
+<Item num="57">Settings:telehealth_in_siu.PTD</Item>
+<Item num="58">Settings:telehealth_out_adt.PTD</Item>
+<Item num="59">Settings:quality_in_oru.PTD</Item>
+<Item num="60">Settings:quality_out_oru.PTD</Item>
+<Item num="61">Settings:immunization_in_vxu.PTD</Item>
+<Item num="62">Settings:immunization_out_vxu.PTD</Item>
+<Item num="63">Settings:publichealth_in_vxu.PTD</Item>
+<Item num="64">Settings:publichealth_out_ack.PTD</Item>
+<Item num="65">Settings:meddispense_in_rds.PTD</Item>
+<Item num="66">Settings:meddispense_out_rds.PTD</Item>
+<Item num="67">Settings:device_in_mdm.PTD</Item>
+<Item num="68">Settings:device_out_mdm.PTD</Item>
+<Item num="69">Settings:document_in_mdm.PTD</Item>
+<Item num="70">Settings:document_out_mdm.PTD</Item>
+<Item num="71">Settings:fax_in_mdm.PTD</Item>
+<Item num="72">Settings:fax_out_mdm.PTD</Item>
+<Item num="73">Settings:referral_in_ref.PTD</Item>
+<Item num="74">Settings:referral_out_ref.PTD</Item>
+<Item num="75">Settings:patientportal_in_adt.PTD</Item>
+<Item num="76">Settings:patientportal_out_adt.PTD</Item>
+<Item num="77">Settings:kiosk_in_adt.PTD</Item>
+<Item num="78">Settings:kiosk_out_adt.PTD</Item>
+<Item num="79">Settings:bedboard_in_adt.PTD</Item>
+<Item num="80">Settings:bedboard_out_adt.PTD</Item>
+<Item num="81">Settings:obsmon_in_oru.PTD</Item>
+<Item num="82">Settings:obsmon_out_oru.PTD</Item>
+<Item num="83">Settings:ehr_in_orm.PTD</Item>
+<Item num="84">Settings:ehr_out_oru.PTD</Item>
+<Item num="85">Settings:insurer_in_dft.PTD</Item>
+<Item num="86">Settings:insurer_out_dft.PTD</Item>
+<Item num="87">Settings:claims_in_dft.PTD</Item>
+<Item num="88">Settings:claims_out_dft.PTD</Item>
+<Item num="89">Settings:finance_in_dft.PTD</Item>
+<Item num="90">Settings:finance_out_dft.PTD</Item>
+<Item num="91">Settings:discharge_in_mdm.PTD</Item>
+<Item num="92">Settings:discharge_out_mdm.PTD</Item>
+<Item num="93">Settings:consent_in_mdm.PTD</Item>
+<Item num="94">Settings:consent_out_mdm.PTD</Item>
+<Item num="95">Settings:hospice_in_adt.PTD</Item>
+<Item num="96">Settings:hospice_out_adt.PTD</Item>
+<Item num="97">Settings:rehab_in_adt.PTD</Item>
+<Item num="98">Settings:rehab_out_adt.PTD</Item>
+<Item num="99">Settings:outreach_in_orm.PTD</Item>
+<Item num="100">Settings:outreach_out_oru.PTD</Item>
+</Contents>
+<ProductionClassInExport></ProductionClassInExport>
+</Deployment>
+
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:epic_in_adt.PTD"><ProjectTextDocument name="Settings:epic_in_adt" description="Settings for epic_in_adt in Production User.Production">
+<![CDATA[<Item Name="epic_in_adt" Category="Green,Tier:6,Zeta" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting><Setting Target="Adapter" Name="Port">54237</Setting><Setting Target="Host" Name="AlertOnError">1</Setting><Setting Target="Host" Name="ArchiveIO">0</Setting><Setting Target="Host" Name="InactivityTimeout">300</Setting><Setting Target="Host" Name="SaveReplies">NotOKs</Setting><Setting Target="Adapter" Name="AllowedIPAddresses"></Setting><Setting Target="Adapter" Name="JobPerConnection">1</Setting><Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting><Setting Target="Adapter" Name="StayConnected">300</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:epic_out_adt.PTD"><ProjectTextDocument name="Settings:epic_out_adt" description="Settings for epic_out_adt in Production User.Production">
+<![CDATA[<Item Name="epic_out_adt" Category="Green,Tier:6,Alpha" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="false" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Adapter" Name="IPAddress">10.33.237.102</Setting><Setting Target="Adapter" Name="Port">28921</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:cerner_in_orm.PTD"><ProjectTextDocument name="Settings:cerner_in_orm" description="Settings for cerner_in_orm in Production User.Production">
+<![CDATA[<Item Name="cerner_in_orm" Category="Orange,Tier:2,Alpha" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting><Setting Target="Adapter" Name="Port">9640</Setting><Setting Target="Host" Name="AlertOnError">1</Setting><Setting Target="Host" Name="ArchiveIO">0</Setting><Setting Target="Host" Name="InactivityTimeout">300</Setting><Setting Target="Host" Name="SaveReplies">NotOKs</Setting><Setting Target="Adapter" Name="AllowedIPAddresses"></Setting><Setting Target="Adapter" Name="JobPerConnection">1</Setting><Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting><Setting Target="Adapter" Name="StayConnected">300</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:cerner_out_orm.PTD"><ProjectTextDocument name="Settings:cerner_out_orm" description="Settings for cerner_out_orm in Production User.Production">
+<![CDATA[<Item Name="cerner_out_orm" Category="Blue,Tier:1,Delta" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Adapter" Name="IPAddress">10.179.201.213</Setting><Setting Target="Adapter" Name="Port">52572</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:labcorp_in_oru.PTD"><ProjectTextDocument name="Settings:labcorp_in_oru" description="Settings for labcorp_in_oru in Production User.Production">
+<![CDATA[<Item Name="labcorp_in_oru" Category="Blue,Tier:4,Beta" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting><Setting Target="Adapter" Name="Port">12751</Setting><Setting Target="Host" Name="AlertOnError">1</Setting><Setting Target="Host" Name="ArchiveIO">0</Setting><Setting Target="Host" Name="InactivityTimeout">300</Setting><Setting Target="Host" Name="SaveReplies">None</Setting><Setting Target="Adapter" Name="AllowedIPAddresses"></Setting><Setting Target="Adapter" Name="JobPerConnection">1</Setting><Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting><Setting Target="Adapter" Name="StayConnected">300</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:labcorp_out_oru.PTD"><ProjectTextDocument name="Settings:labcorp_out_oru" description="Settings for labcorp_out_oru in Production User.Production">
+<![CDATA[<Item Name="labcorp_out_oru" Category="Green,Tier:6,Epsilon" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Adapter" Name="IPAddress">192.168.227.248</Setting><Setting Target="Adapter" Name="Port">51331</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:meditech_in_dft.PTD"><ProjectTextDocument name="Settings:meditech_in_dft" description="Settings for meditech_in_dft in Production User.Production">
+<![CDATA[<Item Name="meditech_in_dft" Category="Purple,Tier:1,Delta" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting><Setting Target="Adapter" Name="Port">24735</Setting><Setting Target="Host" Name="AlertOnError">1</Setting><Setting Target="Host" Name="ArchiveIO">0</Setting><Setting Target="Host" Name="InactivityTimeout">300</Setting><Setting Target="Host" Name="SaveReplies">None</Setting><Setting Target="Adapter" Name="AllowedIPAddresses">172.16.29.192</Setting><Setting Target="Adapter" Name="JobPerConnection">1</Setting><Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting><Setting Target="Adapter" Name="StayConnected">300</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:meditech_out_dft.PTD"><ProjectTextDocument name="Settings:meditech_out_dft" description="Settings for meditech_out_dft in Production User.Production">
+<![CDATA[<Item Name="meditech_out_dft" Category="Blue,Tier:1,Zeta" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Adapter" Name="IPAddress">172.16.29.192</Setting><Setting Target="Adapter" Name="Port">23506</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:radiology_in_orm.PTD"><ProjectTextDocument name="Settings:radiology_in_orm" description="Settings for radiology_in_orm in Production User.Production">
+<![CDATA[<Item Name="radiology_in_orm" Category="Red,Tier:5,Delta" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="true" Schedule=""><Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting><Setting Target="Adapter" Name="Port">17908</Setting><Setting Target="Host" Name="AlertOnError">0</Setting><Setting Target="Host" Name="ArchiveIO">0</Setting><Setting Target="Host" Name="InactivityTimeout">300</Setting><Setting Target="Host" Name="SaveReplies">None</Setting><Setting Target="Adapter" Name="AllowedIPAddresses"></Setting><Setting Target="Adapter" Name="JobPerConnection">0</Setting><Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting><Setting Target="Adapter" Name="StayConnected">300</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:radiology_out_oru.PTD"><ProjectTextDocument name="Settings:radiology_out_oru" description="Settings for radiology_out_oru in Production User.Production">
+<![CDATA[<Item Name="radiology_out_oru" Category="Yellow,Tier:4,Gamma" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Adapter" Name="IPAddress">192.168.251.25</Setting><Setting Target="Adapter" Name="Port">58882</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:pharmacy_in_rde.PTD"><ProjectTextDocument name="Settings:pharmacy_in_rde" description="Settings for pharmacy_in_rde in Production User.Production">
+<![CDATA[<Item Name="pharmacy_in_rde" Category="Purple,Tier:5,Gamma" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="true" Schedule=""><Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting><Setting Target="Adapter" Name="Port">5120</Setting><Setting Target="Host" Name="AlertOnError">1</Setting><Setting Target="Host" Name="ArchiveIO">0</Setting><Setting Target="Host" Name="InactivityTimeout">300</Setting><Setting Target="Host" Name="SaveReplies">NotOKs</Setting><Setting Target="Adapter" Name="AllowedIPAddresses"></Setting><Setting Target="Adapter" Name="JobPerConnection">1</Setting><Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting><Setting Target="Adapter" Name="StayConnected">300</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:pharmacy_out_rde.PTD"><ProjectTextDocument name="Settings:pharmacy_out_rde" description="Settings for pharmacy_out_rde in Production User.Production">
+<![CDATA[<Item Name="pharmacy_out_rde" Category="Blue,Tier:4,Gamma" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Adapter" Name="IPAddress">192.168.236.145</Setting><Setting Target="Adapter" Name="Port">21751</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:billing_in_dft.PTD"><ProjectTextDocument name="Settings:billing_in_dft" description="Settings for billing_in_dft in Production User.Production">
+<![CDATA[<Item Name="billing_in_dft" Category="Yellow,Tier:3,Delta" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting><Setting Target="Adapter" Name="Port">11812</Setting><Setting Target="Host" Name="AlertOnError">1</Setting><Setting Target="Host" Name="ArchiveIO">0</Setting><Setting Target="Host" Name="InactivityTimeout">300</Setting><Setting Target="Host" Name="SaveReplies">None</Setting><Setting Target="Adapter" Name="AllowedIPAddresses">192.168.65.55</Setting><Setting Target="Adapter" Name="JobPerConnection">1</Setting><Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting><Setting Target="Adapter" Name="StayConnected">600</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:billing_out_dft.PTD"><ProjectTextDocument name="Settings:billing_out_dft" description="Settings for billing_out_dft in Production User.Production">
+<![CDATA[<Item Name="billing_out_dft" Category="Blue,Tier:5,Epsilon" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="true" Schedule=""><Setting Target="Adapter" Name="IPAddress">192.168.65.55</Setting><Setting Target="Adapter" Name="Port">25143</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:scheduling_in_siu.PTD"><ProjectTextDocument name="Settings:scheduling_in_siu" description="Settings for scheduling_in_siu in Production User.Production">
+<![CDATA[<Item Name="scheduling_in_siu" Category="Purple,Tier:4,Alpha" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting><Setting Target="Adapter" Name="Port">11400</Setting><Setting Target="Host" Name="AlertOnError">1</Setting><Setting Target="Host" Name="ArchiveIO">0</Setting><Setting Target="Host" Name="InactivityTimeout">300</Setting><Setting Target="Host" Name="SaveReplies">All</Setting><Setting Target="Adapter" Name="AllowedIPAddresses"></Setting><Setting Target="Adapter" Name="JobPerConnection">1</Setting><Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting><Setting Target="Adapter" Name="StayConnected"></Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:scheduling_out_siu.PTD"><ProjectTextDocument name="Settings:scheduling_out_siu" description="Settings for scheduling_out_siu in Production User.Production">
+<![CDATA[<Item Name="scheduling_out_siu" Category="Yellow,Tier:6,Epsilon" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="This is a random comment." LogTraceEvents="false" Schedule=""><Setting Target="Adapter" Name="IPAddress">192.168.98.76</Setting><Setting Target="Adapter" Name="Port">18826</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:registration_in_adt.PTD"><ProjectTextDocument name="Settings:registration_in_adt" description="Settings for registration_in_adt in Production User.Production">
+<![CDATA[<Item Name="registration_in_adt" Category="Yellow,Tier:3,Gamma" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="false" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting><Setting Target="Adapter" Name="Port">51687</Setting><Setting Target="Host" Name="AlertOnError">0</Setting><Setting Target="Host" Name="ArchiveIO">0</Setting><Setting Target="Host" Name="InactivityTimeout">300</Setting><Setting Target="Host" Name="SaveReplies">None</Setting><Setting Target="Adapter" Name="AllowedIPAddresses">172.26.47.110</Setting><Setting Target="Adapter" Name="JobPerConnection">0</Setting><Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting><Setting Target="Adapter" Name="StayConnected"></Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:registration_out_adt.PTD"><ProjectTextDocument name="Settings:registration_out_adt" description="Settings for registration_out_adt in Production User.Production">
+<![CDATA[<Item Name="registration_out_adt" Category="Yellow,Tier:2,Alpha" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="This will be decommissioned" LogTraceEvents="false" Schedule=""><Setting Target="Adapter" Name="IPAddress">172.26.47.110</Setting><Setting Target="Adapter" Name="Port">34180</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:allscripts_in_orm.PTD"><ProjectTextDocument name="Settings:allscripts_in_orm" description="Settings for allscripts_in_orm in Production User.Production">
+<![CDATA[<Item Name="allscripts_in_orm" Category="Green,Tier:6,Alpha" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting><Setting Target="Adapter" Name="Port">26886</Setting><Setting Target="Host" Name="AlertOnError">1</Setting><Setting Target="Host" Name="ArchiveIO">0</Setting><Setting Target="Host" Name="InactivityTimeout">300</Setting><Setting Target="Host" Name="SaveReplies">NotOKs</Setting><Setting Target="Adapter" Name="AllowedIPAddresses"></Setting><Setting Target="Adapter" Name="JobPerConnection">1</Setting><Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting><Setting Target="Adapter" Name="StayConnected">300</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:allscripts_out_orm.PTD"><ProjectTextDocument name="Settings:allscripts_out_orm" description="Settings for allscripts_out_orm in Production User.Production">
+<![CDATA[<Item Name="allscripts_out_orm" Category="Purple,Tier:1,Epsilon" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Adapter" Name="IPAddress">192.168.240.181</Setting><Setting Target="Adapter" Name="Port">60040</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:pathology_in_oru.PTD"><ProjectTextDocument name="Settings:pathology_in_oru" description="Settings for pathology_in_oru in Production User.Production">
+<![CDATA[<Item Name="pathology_in_oru" Category="Purple,Tier:3,Alpha" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Host" Name="MessageSchemaCategory">2.1</Setting><Setting Target="Adapter" Name="Port">61973</Setting><Setting Target="Host" Name="AlertOnError">1</Setting><Setting Target="Host" Name="ArchiveIO">0</Setting><Setting Target="Host" Name="InactivityTimeout">300</Setting><Setting Target="Host" Name="SaveReplies">None</Setting><Setting Target="Adapter" Name="AllowedIPAddresses">10.130.154.89</Setting><Setting Target="Adapter" Name="JobPerConnection">0</Setting><Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting><Setting Target="Adapter" Name="StayConnected"></Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:pathology_out_oru.PTD"><ProjectTextDocument name="Settings:pathology_out_oru" description="Settings for pathology_out_oru in Production User.Production">
+<![CDATA[<Item Name="pathology_out_oru" Category="Green,Tier:4,Epsilon" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="false" Foreground="false" Comment="This will be decommissioned" LogTraceEvents="true" Schedule=""><Setting Target="Adapter" Name="IPAddress">10.130.154.89</Setting><Setting Target="Adapter" Name="Port">34805</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:pacs_in_orm.PTD"><ProjectTextDocument name="Settings:pacs_in_orm" description="Settings for pacs_in_orm in Production User.Production">
+<![CDATA[<Item Name="pacs_in_orm" Category="Yellow,Tier:6,Beta" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="This will be decommissioned" LogTraceEvents="false" Schedule=""><Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting><Setting Target="Adapter" Name="Port">23713</Setting><Setting Target="Host" Name="AlertOnError">1</Setting><Setting Target="Host" Name="ArchiveIO">1</Setting><Setting Target="Host" Name="InactivityTimeout">300</Setting><Setting Target="Host" Name="SaveReplies">IndexNotOKs</Setting><Setting Target="Adapter" Name="AllowedIPAddresses"></Setting><Setting Target="Adapter" Name="JobPerConnection">1</Setting><Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting><Setting Target="Adapter" Name="StayConnected">300</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:pacs_out_oru.PTD"><ProjectTextDocument name="Settings:pacs_out_oru" description="Settings for pacs_out_oru in Production User.Production">
+<![CDATA[<Item Name="pacs_out_oru" Category="Orange,Tier:4,Zeta" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Adapter" Name="IPAddress">10.17.221.204</Setting><Setting Target="Adapter" Name="Port">53668</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:cardiology_in_oru.PTD"><ProjectTextDocument name="Settings:cardiology_in_oru" description="Settings for cardiology_in_oru in Production User.Production">
+<![CDATA[<Item Name="cardiology_in_oru" Category="Green,Tier:1,Epsilon" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="true" Schedule=""><Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting><Setting Target="Adapter" Name="Port">39474</Setting><Setting Target="Host" Name="AlertOnError">1</Setting><Setting Target="Host" Name="ArchiveIO">0</Setting><Setting Target="Host" Name="InactivityTimeout">300</Setting><Setting Target="Host" Name="SaveReplies">None</Setting><Setting Target="Adapter" Name="AllowedIPAddresses"></Setting><Setting Target="Adapter" Name="JobPerConnection">0</Setting><Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting><Setting Target="Adapter" Name="StayConnected">300</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:cardiology_out_orm.PTD"><ProjectTextDocument name="Settings:cardiology_out_orm" description="Settings for cardiology_out_orm in Production User.Production">
+<![CDATA[<Item Name="cardiology_out_orm" Category="Blue,Tier:6,Beta" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Adapter" Name="IPAddress">10.10.136.253</Setting><Setting Target="Adapter" Name="Port">23572</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:hemodialysis_in_oru.PTD"><ProjectTextDocument name="Settings:hemodialysis_in_oru" description="Settings for hemodialysis_in_oru in Production User.Production">
+<![CDATA[<Item Name="hemodialysis_in_oru" Category="Green,Tier:1,Delta" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting><Setting Target="Adapter" Name="Port">58866</Setting><Setting Target="Host" Name="AlertOnError">1</Setting><Setting Target="Host" Name="ArchiveIO">0</Setting><Setting Target="Host" Name="InactivityTimeout">300</Setting><Setting Target="Host" Name="SaveReplies">IndexNotOKs</Setting><Setting Target="Adapter" Name="AllowedIPAddresses"></Setting><Setting Target="Adapter" Name="JobPerConnection">1</Setting><Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting><Setting Target="Adapter" Name="StayConnected">300</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:hemodialysis_out_orm.PTD"><ProjectTextDocument name="Settings:hemodialysis_out_orm" description="Settings for hemodialysis_out_orm in Production User.Production">
+<![CDATA[<Item Name="hemodialysis_out_orm" Category="Purple,Tier:3,Epsilon" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Adapter" Name="IPAddress">192.168.92.43</Setting><Setting Target="Adapter" Name="Port">37282</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:ed_in_adt.PTD"><ProjectTextDocument name="Settings:ed_in_adt" description="Settings for ed_in_adt in Production User.Production">
+<![CDATA[<Item Name="ed_in_adt" Category="Red,Tier:1,Gamma" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting><Setting Target="Adapter" Name="Port">4523</Setting><Setting Target="Host" Name="AlertOnError">1</Setting><Setting Target="Host" Name="ArchiveIO">0</Setting><Setting Target="Host" Name="InactivityTimeout">300</Setting><Setting Target="Host" Name="SaveReplies">NotOKs</Setting><Setting Target="Adapter" Name="AllowedIPAddresses"></Setting><Setting Target="Adapter" Name="JobPerConnection">1</Setting><Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting><Setting Target="Adapter" Name="StayConnected">600</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:ed_out_adt.PTD"><ProjectTextDocument name="Settings:ed_out_adt" description="Settings for ed_out_adt in Production User.Production">
+<![CDATA[<Item Name="ed_out_adt" Category="Blue,Tier:6,Epsilon" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="true" Schedule=""><Setting Target="Adapter" Name="IPAddress">192.168.191.97</Setting><Setting Target="Adapter" Name="Port">23510</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:ambulatory_in_adt.PTD"><ProjectTextDocument name="Settings:ambulatory_in_adt" description="Settings for ambulatory_in_adt in Production User.Production">
+<![CDATA[<Item Name="ambulatory_in_adt" Category="Yellow,Tier:6,Epsilon" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting><Setting Target="Adapter" Name="Port">56719</Setting><Setting Target="Host" Name="AlertOnError">1</Setting><Setting Target="Host" Name="ArchiveIO">0</Setting><Setting Target="Host" Name="InactivityTimeout">300</Setting><Setting Target="Host" Name="SaveReplies">IndexNotOKs</Setting><Setting Target="Adapter" Name="AllowedIPAddresses"></Setting><Setting Target="Adapter" Name="JobPerConnection">0</Setting><Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting><Setting Target="Adapter" Name="StayConnected">300</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:ambulatory_out_adt.PTD"><ProjectTextDocument name="Settings:ambulatory_out_adt" description="Settings for ambulatory_out_adt in Production User.Production">
+<![CDATA[<Item Name="ambulatory_out_adt" Category="Blue,Tier:1,Alpha" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="This is a random comment." LogTraceEvents="false" Schedule=""><Setting Target="Adapter" Name="IPAddress">10.233.197.165</Setting><Setting Target="Adapter" Name="Port">4170</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:inpatient_in_adt.PTD"><ProjectTextDocument name="Settings:inpatient_in_adt" description="Settings for inpatient_in_adt in Production User.Production">
+<![CDATA[<Item Name="inpatient_in_adt" Category="Green,Tier:5,Beta" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Host" Name="MessageSchemaCategory">2.1</Setting><Setting Target="Adapter" Name="Port">62720</Setting><Setting Target="Host" Name="AlertOnError">0</Setting><Setting Target="Host" Name="ArchiveIO">0</Setting><Setting Target="Host" Name="InactivityTimeout">300</Setting><Setting Target="Host" Name="SaveReplies">NotOKs</Setting><Setting Target="Adapter" Name="AllowedIPAddresses"></Setting><Setting Target="Adapter" Name="JobPerConnection">1</Setting><Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting><Setting Target="Adapter" Name="StayConnected">300</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:inpatient_out_adt.PTD"><ProjectTextDocument name="Settings:inpatient_out_adt" description="Settings for inpatient_out_adt in Production User.Production">
+<![CDATA[<Item Name="inpatient_out_adt" Category="Yellow,Tier:5,Zeta" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Adapter" Name="IPAddress">10.210.115.111</Setting><Setting Target="Adapter" Name="Port">49636</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:interface_engine_in_ack.PTD"><ProjectTextDocument name="Settings:interface_engine_in_ack" description="Settings for interface_engine_in_ack in Production User.Production">
+<![CDATA[<Item Name="interface_engine_in_ack" Category="Orange,Tier:2,Gamma" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="This will be decommissioned" LogTraceEvents="false" Schedule=""><Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting><Setting Target="Adapter" Name="Port">33735</Setting><Setting Target="Host" Name="AlertOnError">0</Setting><Setting Target="Host" Name="ArchiveIO">0</Setting><Setting Target="Host" Name="InactivityTimeout">300</Setting><Setting Target="Host" Name="SaveReplies">NotOKs</Setting><Setting Target="Adapter" Name="AllowedIPAddresses"></Setting><Setting Target="Adapter" Name="JobPerConnection">0</Setting><Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting><Setting Target="Adapter" Name="StayConnected">300</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:interface_engine_out_ack.PTD"><ProjectTextDocument name="Settings:interface_engine_out_ack" description="Settings for interface_engine_out_ack in Production User.Production">
+<![CDATA[<Item Name="interface_engine_out_ack" Category="Blue,Tier:1,Gamma" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Adapter" Name="IPAddress">10.148.238.166</Setting><Setting Target="Adapter" Name="Port">41343</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:ris_in_orm.PTD"><ProjectTextDocument name="Settings:ris_in_orm" description="Settings for ris_in_orm in Production User.Production">
+<![CDATA[<Item Name="ris_in_orm" Category="Red,Tier:4,Epsilon" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting><Setting Target="Adapter" Name="Port">24536</Setting><Setting Target="Host" Name="AlertOnError">1</Setting><Setting Target="Host" Name="ArchiveIO">0</Setting><Setting Target="Host" Name="InactivityTimeout">300</Setting><Setting Target="Host" Name="SaveReplies">NotOKs</Setting><Setting Target="Adapter" Name="AllowedIPAddresses"></Setting><Setting Target="Adapter" Name="JobPerConnection">0</Setting><Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting><Setting Target="Adapter" Name="StayConnected">600</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:ris_out_oru.PTD"><ProjectTextDocument name="Settings:ris_out_oru" description="Settings for ris_out_oru in Production User.Production">
+<![CDATA[<Item Name="ris_out_oru" Category="Blue,Tier:3,Epsilon" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="false" Foreground="false" Comment="This will be decommissioned" LogTraceEvents="false" Schedule=""><Setting Target="Adapter" Name="IPAddress">172.25.44.49</Setting><Setting Target="Adapter" Name="Port">54167</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:lab_analyzer_in_oru.PTD"><ProjectTextDocument name="Settings:lab_analyzer_in_oru" description="Settings for lab_analyzer_in_oru in Production User.Production">
+<![CDATA[<Item Name="lab_analyzer_in_oru" Category="Green,Tier:1,Alpha" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting><Setting Target="Adapter" Name="Port">25564</Setting><Setting Target="Host" Name="AlertOnError">1</Setting><Setting Target="Host" Name="ArchiveIO">0</Setting><Setting Target="Host" Name="InactivityTimeout">300</Setting><Setting Target="Host" Name="SaveReplies">NotOKs</Setting><Setting Target="Adapter" Name="AllowedIPAddresses">10.179.232.3</Setting><Setting Target="Adapter" Name="JobPerConnection">0</Setting><Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting><Setting Target="Adapter" Name="StayConnected">300</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:lab_analyzer_out_orm.PTD"><ProjectTextDocument name="Settings:lab_analyzer_out_orm" description="Settings for lab_analyzer_out_orm in Production User.Production">
+<![CDATA[<Item Name="lab_analyzer_out_orm" Category="Red,Tier:2,Epsilon" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Adapter" Name="IPAddress">10.179.232.3</Setting><Setting Target="Adapter" Name="Port">42526</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:microbiology_in_oru.PTD"><ProjectTextDocument name="Settings:microbiology_in_oru" description="Settings for microbiology_in_oru in Production User.Production">
+<![CDATA[<Item Name="microbiology_in_oru" Category="Blue,Tier:4,Gamma" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="This is a random comment." LogTraceEvents="false" Schedule=""><Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting><Setting Target="Adapter" Name="Port">41117</Setting><Setting Target="Host" Name="AlertOnError">1</Setting><Setting Target="Host" Name="ArchiveIO">0</Setting><Setting Target="Host" Name="InactivityTimeout">300</Setting><Setting Target="Host" Name="SaveReplies">None</Setting><Setting Target="Adapter" Name="AllowedIPAddresses"></Setting><Setting Target="Adapter" Name="JobPerConnection">1</Setting><Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting><Setting Target="Adapter" Name="StayConnected">300</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:microbiology_out_orm.PTD"><ProjectTextDocument name="Settings:microbiology_out_orm" description="Settings for microbiology_out_orm in Production User.Production">
+<![CDATA[<Item Name="microbiology_out_orm" Category="Yellow,Tier:4,Beta" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Adapter" Name="IPAddress">192.168.4.121</Setting><Setting Target="Adapter" Name="Port">36334</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:anesthesia_in_orm.PTD"><ProjectTextDocument name="Settings:anesthesia_in_orm" description="Settings for anesthesia_in_orm in Production User.Production">
+<![CDATA[<Item Name="anesthesia_in_orm" Category="Orange,Tier:2,Gamma" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="This is a random comment." LogTraceEvents="false" Schedule=""><Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting><Setting Target="Adapter" Name="Port">57274</Setting><Setting Target="Host" Name="AlertOnError">1</Setting><Setting Target="Host" Name="ArchiveIO">1</Setting><Setting Target="Host" Name="InactivityTimeout"></Setting><Setting Target="Host" Name="SaveReplies">IndexAll</Setting><Setting Target="Adapter" Name="AllowedIPAddresses"></Setting><Setting Target="Adapter" Name="JobPerConnection">1</Setting><Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting><Setting Target="Adapter" Name="StayConnected">300</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:anesthesia_out_orm.PTD"><ProjectTextDocument name="Settings:anesthesia_out_orm" description="Settings for anesthesia_out_orm in Production User.Production">
+<![CDATA[<Item Name="anesthesia_out_orm" Category="Orange,Tier:6,Beta" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Adapter" Name="IPAddress">172.19.95.216</Setting><Setting Target="Adapter" Name="Port">15798</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:bloodbank_in_oru.PTD"><ProjectTextDocument name="Settings:bloodbank_in_oru" description="Settings for bloodbank_in_oru in Production User.Production">
+<![CDATA[<Item Name="bloodbank_in_oru" Category="Red,Tier:1,Zeta" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting><Setting Target="Adapter" Name="Port">64777</Setting><Setting Target="Host" Name="AlertOnError">1</Setting><Setting Target="Host" Name="ArchiveIO">0</Setting><Setting Target="Host" Name="InactivityTimeout">300</Setting><Setting Target="Host" Name="SaveReplies">None</Setting><Setting Target="Adapter" Name="AllowedIPAddresses"></Setting><Setting Target="Adapter" Name="JobPerConnection">0</Setting><Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting><Setting Target="Adapter" Name="StayConnected">300</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:bloodbank_out_orm.PTD"><ProjectTextDocument name="Settings:bloodbank_out_orm" description="Settings for bloodbank_out_orm in Production User.Production">
+<![CDATA[<Item Name="bloodbank_out_orm" Category="Orange,Tier:3,Beta" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Adapter" Name="IPAddress">192.168.39.202</Setting><Setting Target="Adapter" Name="Port">9538</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:pharmacy_in_rxo.PTD"><ProjectTextDocument name="Settings:pharmacy_in_rxo" description="Settings for pharmacy_in_rxo in Production User.Production">
+<![CDATA[<Item Name="pharmacy_in_rxo" Category="Green,Tier:2,Delta" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting><Setting Target="Adapter" Name="Port">59753</Setting><Setting Target="Host" Name="AlertOnError">1</Setting><Setting Target="Host" Name="ArchiveIO">1</Setting><Setting Target="Host" Name="InactivityTimeout">300</Setting><Setting Target="Host" Name="SaveReplies">NotOKs</Setting><Setting Target="Adapter" Name="AllowedIPAddresses"></Setting><Setting Target="Adapter" Name="JobPerConnection">0</Setting><Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting><Setting Target="Adapter" Name="StayConnected"></Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:pharmacy_out_rxo.PTD"><ProjectTextDocument name="Settings:pharmacy_out_rxo" description="Settings for pharmacy_out_rxo in Production User.Production">
+<![CDATA[<Item Name="pharmacy_out_rxo" Category="Blue,Tier:3,Delta" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="This is a random comment." LogTraceEvents="false" Schedule=""><Setting Target="Adapter" Name="IPAddress">192.168.236.145</Setting><Setting Target="Adapter" Name="Port">42116</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:dicom_in_orm.PTD"><ProjectTextDocument name="Settings:dicom_in_orm" description="Settings for dicom_in_orm in Production User.Production">
+<![CDATA[<Item Name="dicom_in_orm" Category="Blue,Tier:4,Zeta" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting><Setting Target="Adapter" Name="Port">8364</Setting><Setting Target="Host" Name="AlertOnError">1</Setting><Setting Target="Host" Name="ArchiveIO">0</Setting><Setting Target="Host" Name="InactivityTimeout">600</Setting><Setting Target="Host" Name="SaveReplies">None</Setting><Setting Target="Adapter" Name="AllowedIPAddresses"></Setting><Setting Target="Adapter" Name="JobPerConnection">0</Setting><Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting><Setting Target="Adapter" Name="StayConnected">300</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:dicom_out_orm.PTD"><ProjectTextDocument name="Settings:dicom_out_orm" description="Settings for dicom_out_orm in Production User.Production">
+<![CDATA[<Item Name="dicom_out_orm" Category="Yellow,Tier:1,Alpha" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Adapter" Name="IPAddress">10.205.85.61</Setting><Setting Target="Adapter" Name="Port">51682</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:ehrsuite_in_adt.PTD"><ProjectTextDocument name="Settings:ehrsuite_in_adt" description="Settings for ehrsuite_in_adt in Production User.Production">
+<![CDATA[<Item Name="ehrsuite_in_adt" Category="Purple,Tier:4,Alpha" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting><Setting Target="Adapter" Name="Port">13952</Setting><Setting Target="Host" Name="AlertOnError">1</Setting><Setting Target="Host" Name="ArchiveIO">0</Setting><Setting Target="Host" Name="InactivityTimeout">300</Setting><Setting Target="Host" Name="SaveReplies">None</Setting><Setting Target="Adapter" Name="AllowedIPAddresses"></Setting><Setting Target="Adapter" Name="JobPerConnection">1</Setting><Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting><Setting Target="Adapter" Name="StayConnected">0</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:ehrsuite_out_adt.PTD"><ProjectTextDocument name="Settings:ehrsuite_out_adt" description="Settings for ehrsuite_out_adt in Production User.Production">
+<![CDATA[<Item Name="ehrsuite_out_adt" Category="Orange,Tier:5,Epsilon" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="true" Schedule=""><Setting Target="Adapter" Name="IPAddress">172.23.193.158</Setting><Setting Target="Adapter" Name="Port">3650</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:hl7router_in_oru.PTD"><ProjectTextDocument name="Settings:hl7router_in_oru" description="Settings for hl7router_in_oru in Production User.Production">
+<![CDATA[<Item Name="hl7router_in_oru" Category="Purple,Tier:4,Alpha" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="This is a random comment." LogTraceEvents="false" Schedule=""><Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting><Setting Target="Adapter" Name="Port">57236</Setting><Setting Target="Host" Name="AlertOnError">1</Setting><Setting Target="Host" Name="ArchiveIO">1</Setting><Setting Target="Host" Name="InactivityTimeout">300</Setting><Setting Target="Host" Name="SaveReplies">None</Setting><Setting Target="Adapter" Name="AllowedIPAddresses"></Setting><Setting Target="Adapter" Name="JobPerConnection">0</Setting><Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting><Setting Target="Adapter" Name="StayConnected">300</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:hl7router_out_orm.PTD"><ProjectTextDocument name="Settings:hl7router_out_orm" description="Settings for hl7router_out_orm in Production User.Production">
+<![CDATA[<Item Name="hl7router_out_orm" Category="Blue,Tier:3,Alpha" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="false" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Adapter" Name="IPAddress">192.168.227.197</Setting><Setting Target="Adapter" Name="Port">30389</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:nursecall_in_evt.PTD"><ProjectTextDocument name="Settings:nursecall_in_evt" description="Settings for nursecall_in_evt in Production User.Production">
+<![CDATA[<Item Name="nursecall_in_evt" Category="Purple,Tier:3,Delta" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="true" Schedule=""><Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting><Setting Target="Adapter" Name="Port">61627</Setting><Setting Target="Host" Name="AlertOnError">1</Setting><Setting Target="Host" Name="ArchiveIO">0</Setting><Setting Target="Host" Name="InactivityTimeout">300</Setting><Setting Target="Host" Name="SaveReplies">None</Setting><Setting Target="Adapter" Name="AllowedIPAddresses"></Setting><Setting Target="Adapter" Name="JobPerConnection">1</Setting><Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting><Setting Target="Adapter" Name="StayConnected">300</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:nursecall_out_evt.PTD"><ProjectTextDocument name="Settings:nursecall_out_evt" description="Settings for nursecall_out_evt in Production User.Production">
+<![CDATA[<Item Name="nursecall_out_evt" Category="Green,Tier:4,Delta" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Adapter" Name="IPAddress">10.84.234.112</Setting><Setting Target="Adapter" Name="Port">44967</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:telehealth_in_siu.PTD"><ProjectTextDocument name="Settings:telehealth_in_siu" description="Settings for telehealth_in_siu in Production User.Production">
+<![CDATA[<Item Name="telehealth_in_siu" Category="Red,Tier:3,Gamma" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting><Setting Target="Adapter" Name="Port">48923</Setting><Setting Target="Host" Name="AlertOnError">1</Setting><Setting Target="Host" Name="ArchiveIO">0</Setting><Setting Target="Host" Name="InactivityTimeout">300</Setting><Setting Target="Host" Name="SaveReplies">None</Setting><Setting Target="Adapter" Name="AllowedIPAddresses"></Setting><Setting Target="Adapter" Name="JobPerConnection">1</Setting><Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting><Setting Target="Adapter" Name="StayConnected">300</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:telehealth_out_adt.PTD"><ProjectTextDocument name="Settings:telehealth_out_adt" description="Settings for telehealth_out_adt in Production User.Production">
+<![CDATA[<Item Name="telehealth_out_adt" Category="Blue,Tier:2,Gamma" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Adapter" Name="IPAddress">10.28.128.116</Setting><Setting Target="Adapter" Name="Port">42456</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:quality_in_oru.PTD"><ProjectTextDocument name="Settings:quality_in_oru" description="Settings for quality_in_oru in Production User.Production">
+<![CDATA[<Item Name="quality_in_oru" Category="Red,Tier:3,Zeta" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting><Setting Target="Adapter" Name="Port">58968</Setting><Setting Target="Host" Name="AlertOnError">1</Setting><Setting Target="Host" Name="ArchiveIO">0</Setting><Setting Target="Host" Name="InactivityTimeout">300</Setting><Setting Target="Host" Name="SaveReplies">NotOKs</Setting><Setting Target="Adapter" Name="AllowedIPAddresses"></Setting><Setting Target="Adapter" Name="JobPerConnection">0</Setting><Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting><Setting Target="Adapter" Name="StayConnected">0</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:quality_out_oru.PTD"><ProjectTextDocument name="Settings:quality_out_oru" description="Settings for quality_out_oru in Production User.Production">
+<![CDATA[<Item Name="quality_out_oru" Category="Orange,Tier:6,Zeta" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Adapter" Name="IPAddress">192.168.96.140</Setting><Setting Target="Adapter" Name="Port">50210</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:immunization_in_vxu.PTD"><ProjectTextDocument name="Settings:immunization_in_vxu" description="Settings for immunization_in_vxu in Production User.Production">
+<![CDATA[<Item Name="immunization_in_vxu" Category="Purple,Tier:2,Epsilon" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting><Setting Target="Adapter" Name="Port">44446</Setting><Setting Target="Host" Name="AlertOnError">1</Setting><Setting Target="Host" Name="ArchiveIO">0</Setting><Setting Target="Host" Name="InactivityTimeout">300</Setting><Setting Target="Host" Name="SaveReplies">NotOKs</Setting><Setting Target="Adapter" Name="AllowedIPAddresses"></Setting><Setting Target="Adapter" Name="JobPerConnection">1</Setting><Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting><Setting Target="Adapter" Name="StayConnected">600</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:immunization_out_vxu.PTD"><ProjectTextDocument name="Settings:immunization_out_vxu" description="Settings for immunization_out_vxu in Production User.Production">
+<![CDATA[<Item Name="immunization_out_vxu" Category="Orange,Tier:4,Beta" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Adapter" Name="IPAddress">192.168.120.158</Setting><Setting Target="Adapter" Name="Port">59865</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:publichealth_in_vxu.PTD"><ProjectTextDocument name="Settings:publichealth_in_vxu" description="Settings for publichealth_in_vxu in Production User.Production">
+<![CDATA[<Item Name="publichealth_in_vxu" Category="Orange,Tier:1,Epsilon" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="This will be decommissioned" LogTraceEvents="false" Schedule=""><Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting><Setting Target="Adapter" Name="Port">13365</Setting><Setting Target="Host" Name="AlertOnError">1</Setting><Setting Target="Host" Name="ArchiveIO">0</Setting><Setting Target="Host" Name="InactivityTimeout">0</Setting><Setting Target="Host" Name="SaveReplies">NotOKs</Setting><Setting Target="Adapter" Name="AllowedIPAddresses"></Setting><Setting Target="Adapter" Name="JobPerConnection">0</Setting><Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting><Setting Target="Adapter" Name="StayConnected"></Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:publichealth_out_ack.PTD"><ProjectTextDocument name="Settings:publichealth_out_ack" description="Settings for publichealth_out_ack in Production User.Production">
+<![CDATA[<Item Name="publichealth_out_ack" Category="Purple,Tier:4,Zeta" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="This is a random comment." LogTraceEvents="false" Schedule=""><Setting Target="Adapter" Name="IPAddress">172.26.126.245</Setting><Setting Target="Adapter" Name="Port">18332</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:meddispense_in_rds.PTD"><ProjectTextDocument name="Settings:meddispense_in_rds" description="Settings for meddispense_in_rds in Production User.Production">
+<![CDATA[<Item Name="meddispense_in_rds" Category="Orange,Tier:4,Zeta" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="true" Schedule=""><Setting Target="Host" Name="MessageSchemaCategory">2.1</Setting><Setting Target="Adapter" Name="Port">44555</Setting><Setting Target="Host" Name="AlertOnError">1</Setting><Setting Target="Host" Name="ArchiveIO">0</Setting><Setting Target="Host" Name="InactivityTimeout">300</Setting><Setting Target="Host" Name="SaveReplies">None</Setting><Setting Target="Adapter" Name="AllowedIPAddresses"></Setting><Setting Target="Adapter" Name="JobPerConnection">1</Setting><Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting><Setting Target="Adapter" Name="StayConnected">300</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:meddispense_out_rds.PTD"><ProjectTextDocument name="Settings:meddispense_out_rds" description="Settings for meddispense_out_rds in Production User.Production">
+<![CDATA[<Item Name="meddispense_out_rds" Category="Orange,Tier:5,Epsilon" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Adapter" Name="IPAddress">10.248.67.232</Setting><Setting Target="Adapter" Name="Port">42526</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:device_in_mdm.PTD"><ProjectTextDocument name="Settings:device_in_mdm" description="Settings for device_in_mdm in Production User.Production">
+<![CDATA[<Item Name="device_in_mdm" Category="Purple,Tier:1,Beta" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Host" Name="MessageSchemaCategory">2.1</Setting><Setting Target="Adapter" Name="Port">53081</Setting><Setting Target="Host" Name="AlertOnError">1</Setting><Setting Target="Host" Name="ArchiveIO">0</Setting><Setting Target="Host" Name="InactivityTimeout"></Setting><Setting Target="Host" Name="SaveReplies">NotOKs</Setting><Setting Target="Adapter" Name="AllowedIPAddresses"></Setting><Setting Target="Adapter" Name="JobPerConnection">0</Setting><Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting><Setting Target="Adapter" Name="StayConnected">300</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:device_out_mdm.PTD"><ProjectTextDocument name="Settings:device_out_mdm" description="Settings for device_out_mdm in Production User.Production">
+<![CDATA[<Item Name="device_out_mdm" Category="Blue,Tier:4,Epsilon" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Adapter" Name="IPAddress">172.16.75.51</Setting><Setting Target="Adapter" Name="Port">16349</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:document_in_mdm.PTD"><ProjectTextDocument name="Settings:document_in_mdm" description="Settings for document_in_mdm in Production User.Production">
+<![CDATA[<Item Name="document_in_mdm" Category="Blue,Tier:6,Epsilon" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting><Setting Target="Adapter" Name="Port">20266</Setting><Setting Target="Host" Name="AlertOnError">0</Setting><Setting Target="Host" Name="ArchiveIO">0</Setting><Setting Target="Host" Name="InactivityTimeout">300</Setting><Setting Target="Host" Name="SaveReplies">None</Setting><Setting Target="Adapter" Name="AllowedIPAddresses"></Setting><Setting Target="Adapter" Name="JobPerConnection">1</Setting><Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting><Setting Target="Adapter" Name="StayConnected">600</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:document_out_mdm.PTD"><ProjectTextDocument name="Settings:document_out_mdm" description="Settings for document_out_mdm in Production User.Production">
+<![CDATA[<Item Name="document_out_mdm" Category="Green,Tier:5,Alpha" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="true" Schedule=""><Setting Target="Adapter" Name="IPAddress">10.207.224.229</Setting><Setting Target="Adapter" Name="Port">32143</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:fax_in_mdm.PTD"><ProjectTextDocument name="Settings:fax_in_mdm" description="Settings for fax_in_mdm in Production User.Production">
+<![CDATA[<Item Name="fax_in_mdm" Category="Green,Tier:2,Epsilon" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting><Setting Target="Adapter" Name="Port">42656</Setting><Setting Target="Host" Name="AlertOnError">1</Setting><Setting Target="Host" Name="ArchiveIO">0</Setting><Setting Target="Host" Name="InactivityTimeout">300</Setting><Setting Target="Host" Name="SaveReplies">NotOKs</Setting><Setting Target="Adapter" Name="AllowedIPAddresses"></Setting><Setting Target="Adapter" Name="JobPerConnection">0</Setting><Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting><Setting Target="Adapter" Name="StayConnected">600</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:fax_out_mdm.PTD"><ProjectTextDocument name="Settings:fax_out_mdm" description="Settings for fax_out_mdm in Production User.Production">
+<![CDATA[<Item Name="fax_out_mdm" Category="Blue,Tier:1,Beta" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Adapter" Name="IPAddress">10.21.190.22</Setting><Setting Target="Adapter" Name="Port">27687</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:referral_in_ref.PTD"><ProjectTextDocument name="Settings:referral_in_ref" description="Settings for referral_in_ref in Production User.Production">
+<![CDATA[<Item Name="referral_in_ref" Category="Red,Tier:2,Beta" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Host" Name="MessageSchemaCategory">2.1</Setting><Setting Target="Adapter" Name="Port">39249</Setting><Setting Target="Host" Name="AlertOnError">1</Setting><Setting Target="Host" Name="ArchiveIO">0</Setting><Setting Target="Host" Name="InactivityTimeout">300</Setting><Setting Target="Host" Name="SaveReplies">NotOKs</Setting><Setting Target="Adapter" Name="AllowedIPAddresses">172.26.74.52</Setting><Setting Target="Adapter" Name="JobPerConnection">1</Setting><Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting><Setting Target="Adapter" Name="StayConnected">300</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:referral_out_ref.PTD"><ProjectTextDocument name="Settings:referral_out_ref" description="Settings for referral_out_ref in Production User.Production">
+<![CDATA[<Item Name="referral_out_ref" Category="Orange,Tier:6,Epsilon" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Adapter" Name="IPAddress">172.26.74.52</Setting><Setting Target="Adapter" Name="Port">53862</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:patientportal_in_adt.PTD"><ProjectTextDocument name="Settings:patientportal_in_adt" description="Settings for patientportal_in_adt in Production User.Production">
+<![CDATA[<Item Name="patientportal_in_adt" Category="Purple,Tier:6,Zeta" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Host" Name="MessageSchemaCategory">2.1</Setting><Setting Target="Adapter" Name="Port">49969</Setting><Setting Target="Host" Name="AlertOnError">1</Setting><Setting Target="Host" Name="ArchiveIO">0</Setting><Setting Target="Host" Name="InactivityTimeout"></Setting><Setting Target="Host" Name="SaveReplies">NotOKs</Setting><Setting Target="Adapter" Name="AllowedIPAddresses">172.23.254.54</Setting><Setting Target="Adapter" Name="JobPerConnection">1</Setting><Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting><Setting Target="Adapter" Name="StayConnected">300</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:patientportal_out_adt.PTD"><ProjectTextDocument name="Settings:patientportal_out_adt" description="Settings for patientportal_out_adt in Production User.Production">
+<![CDATA[<Item Name="patientportal_out_adt" Category="Orange,Tier:6,Delta" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="This is a random comment." LogTraceEvents="false" Schedule=""><Setting Target="Adapter" Name="IPAddress">172.23.254.54</Setting><Setting Target="Adapter" Name="Port">58093</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:kiosk_in_adt.PTD"><ProjectTextDocument name="Settings:kiosk_in_adt" description="Settings for kiosk_in_adt in Production User.Production">
+<![CDATA[<Item Name="kiosk_in_adt" Category="Orange,Tier:1,Gamma" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting><Setting Target="Adapter" Name="Port">32092</Setting><Setting Target="Host" Name="AlertOnError">1</Setting><Setting Target="Host" Name="ArchiveIO">0</Setting><Setting Target="Host" Name="InactivityTimeout">300</Setting><Setting Target="Host" Name="SaveReplies">None</Setting><Setting Target="Adapter" Name="AllowedIPAddresses">192.168.93.182</Setting><Setting Target="Adapter" Name="JobPerConnection">0</Setting><Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting><Setting Target="Adapter" Name="StayConnected">300</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:kiosk_out_adt.PTD"><ProjectTextDocument name="Settings:kiosk_out_adt" description="Settings for kiosk_out_adt in Production User.Production">
+<![CDATA[<Item Name="kiosk_out_adt" Category="Red,Tier:6,Beta" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Adapter" Name="IPAddress">192.168.93.182</Setting><Setting Target="Adapter" Name="Port">26006</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:bedboard_in_adt.PTD"><ProjectTextDocument name="Settings:bedboard_in_adt" description="Settings for bedboard_in_adt in Production User.Production">
+<![CDATA[<Item Name="bedboard_in_adt" Category="Red,Tier:1,Epsilon" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting><Setting Target="Adapter" Name="Port">31800</Setting><Setting Target="Host" Name="AlertOnError">1</Setting><Setting Target="Host" Name="ArchiveIO">1</Setting><Setting Target="Host" Name="InactivityTimeout">300</Setting><Setting Target="Host" Name="SaveReplies">NotOKs</Setting><Setting Target="Adapter" Name="AllowedIPAddresses"></Setting><Setting Target="Adapter" Name="JobPerConnection">0</Setting><Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting><Setting Target="Adapter" Name="StayConnected">300</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:bedboard_out_adt.PTD"><ProjectTextDocument name="Settings:bedboard_out_adt" description="Settings for bedboard_out_adt in Production User.Production">
+<![CDATA[<Item Name="bedboard_out_adt" Category="Orange,Tier:5,Gamma" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Adapter" Name="IPAddress">192.168.70.160</Setting><Setting Target="Adapter" Name="Port">56311</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:obsmon_in_oru.PTD"><ProjectTextDocument name="Settings:obsmon_in_oru" description="Settings for obsmon_in_oru in Production User.Production">
+<![CDATA[<Item Name="obsmon_in_oru" Category="Orange,Tier:6,Gamma" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting><Setting Target="Adapter" Name="Port">2543</Setting><Setting Target="Host" Name="AlertOnError">1</Setting><Setting Target="Host" Name="ArchiveIO">0</Setting><Setting Target="Host" Name="InactivityTimeout">300</Setting><Setting Target="Host" Name="SaveReplies">NotOKs</Setting><Setting Target="Adapter" Name="AllowedIPAddresses">172.28.223.169</Setting><Setting Target="Adapter" Name="JobPerConnection">0</Setting><Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting><Setting Target="Adapter" Name="StayConnected">600</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:obsmon_out_oru.PTD"><ProjectTextDocument name="Settings:obsmon_out_oru" description="Settings for obsmon_out_oru in Production User.Production">
+<![CDATA[<Item Name="obsmon_out_oru" Category="Purple,Tier:4,Zeta" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Adapter" Name="IPAddress">172.28.223.169</Setting><Setting Target="Adapter" Name="Port">17069</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:ehr_in_orm.PTD"><ProjectTextDocument name="Settings:ehr_in_orm" description="Settings for ehr_in_orm in Production User.Production">
+<![CDATA[<Item Name="ehr_in_orm" Category="Blue,Tier:6,Alpha" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="false" Foreground="false" Comment="This will be decommissioned" LogTraceEvents="false" Schedule=""><Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting><Setting Target="Adapter" Name="Port">17579</Setting><Setting Target="Host" Name="AlertOnError">1</Setting><Setting Target="Host" Name="ArchiveIO">0</Setting><Setting Target="Host" Name="InactivityTimeout">300</Setting><Setting Target="Host" Name="SaveReplies">None</Setting><Setting Target="Adapter" Name="AllowedIPAddresses"></Setting><Setting Target="Adapter" Name="JobPerConnection">0</Setting><Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting><Setting Target="Adapter" Name="StayConnected">300</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:ehr_out_oru.PTD"><ProjectTextDocument name="Settings:ehr_out_oru" description="Settings for ehr_out_oru in Production User.Production">
+<![CDATA[<Item Name="ehr_out_oru" Category="Red,Tier:1,Beta" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Adapter" Name="IPAddress">192.168.248.203</Setting><Setting Target="Adapter" Name="Port">44036</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:insurer_in_dft.PTD"><ProjectTextDocument name="Settings:insurer_in_dft" description="Settings for insurer_in_dft in Production User.Production">
+<![CDATA[<Item Name="insurer_in_dft" Category="Purple,Tier:4,Epsilon" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="false" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Host" Name="MessageSchemaCategory">2.1</Setting><Setting Target="Adapter" Name="Port">33314</Setting><Setting Target="Host" Name="AlertOnError">1</Setting><Setting Target="Host" Name="ArchiveIO">0</Setting><Setting Target="Host" Name="InactivityTimeout">300</Setting><Setting Target="Host" Name="SaveReplies">None</Setting><Setting Target="Adapter" Name="AllowedIPAddresses"></Setting><Setting Target="Adapter" Name="JobPerConnection">1</Setting><Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting><Setting Target="Adapter" Name="StayConnected">300</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:insurer_out_dft.PTD"><ProjectTextDocument name="Settings:insurer_out_dft" description="Settings for insurer_out_dft in Production User.Production">
+<![CDATA[<Item Name="insurer_out_dft" Category="Orange,Tier:4,Beta" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Adapter" Name="IPAddress">172.25.102.72</Setting><Setting Target="Adapter" Name="Port">48115</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:claims_in_dft.PTD"><ProjectTextDocument name="Settings:claims_in_dft" description="Settings for claims_in_dft in Production User.Production">
+<![CDATA[<Item Name="claims_in_dft" Category="Red,Tier:4,Beta" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting><Setting Target="Adapter" Name="Port">59129</Setting><Setting Target="Host" Name="AlertOnError">1</Setting><Setting Target="Host" Name="ArchiveIO">0</Setting><Setting Target="Host" Name="InactivityTimeout">300</Setting><Setting Target="Host" Name="SaveReplies">None</Setting><Setting Target="Adapter" Name="AllowedIPAddresses"></Setting><Setting Target="Adapter" Name="JobPerConnection">1</Setting><Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting><Setting Target="Adapter" Name="StayConnected">300</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:claims_out_dft.PTD"><ProjectTextDocument name="Settings:claims_out_dft" description="Settings for claims_out_dft in Production User.Production">
+<![CDATA[<Item Name="claims_out_dft" Category="Red,Tier:6,Epsilon" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Adapter" Name="IPAddress">10.165.242.73</Setting><Setting Target="Adapter" Name="Port">11351</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:finance_in_dft.PTD"><ProjectTextDocument name="Settings:finance_in_dft" description="Settings for finance_in_dft in Production User.Production">
+<![CDATA[<Item Name="finance_in_dft" Category="Yellow,Tier:6,Alpha" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting><Setting Target="Adapter" Name="Port">51774</Setting><Setting Target="Host" Name="AlertOnError">1</Setting><Setting Target="Host" Name="ArchiveIO">0</Setting><Setting Target="Host" Name="InactivityTimeout">300</Setting><Setting Target="Host" Name="SaveReplies">None</Setting><Setting Target="Adapter" Name="AllowedIPAddresses"></Setting><Setting Target="Adapter" Name="JobPerConnection">1</Setting><Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting><Setting Target="Adapter" Name="StayConnected">300</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:finance_out_dft.PTD"><ProjectTextDocument name="Settings:finance_out_dft" description="Settings for finance_out_dft in Production User.Production">
+<![CDATA[<Item Name="finance_out_dft" Category="Red,Tier:5,Delta" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Adapter" Name="IPAddress">10.68.182.214</Setting><Setting Target="Adapter" Name="Port">10010</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:discharge_in_mdm.PTD"><ProjectTextDocument name="Settings:discharge_in_mdm" description="Settings for discharge_in_mdm in Production User.Production">
+<![CDATA[<Item Name="discharge_in_mdm" Category="Green,Tier:1,Epsilon" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting><Setting Target="Adapter" Name="Port">54944</Setting><Setting Target="Host" Name="AlertOnError">1</Setting><Setting Target="Host" Name="ArchiveIO">0</Setting><Setting Target="Host" Name="InactivityTimeout">300</Setting><Setting Target="Host" Name="SaveReplies">NotOKs</Setting><Setting Target="Adapter" Name="AllowedIPAddresses"></Setting><Setting Target="Adapter" Name="JobPerConnection">1</Setting><Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting><Setting Target="Adapter" Name="StayConnected">300</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:discharge_out_mdm.PTD"><ProjectTextDocument name="Settings:discharge_out_mdm" description="Settings for discharge_out_mdm in Production User.Production">
+<![CDATA[<Item Name="discharge_out_mdm" Category="Yellow,Tier:6,Alpha" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="false" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Adapter" Name="IPAddress">10.140.66.8</Setting><Setting Target="Adapter" Name="Port">57922</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:consent_in_mdm.PTD"><ProjectTextDocument name="Settings:consent_in_mdm" description="Settings for consent_in_mdm in Production User.Production">
+<![CDATA[<Item Name="consent_in_mdm" Category="Orange,Tier:5,Zeta" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting><Setting Target="Adapter" Name="Port">7971</Setting><Setting Target="Host" Name="AlertOnError">1</Setting><Setting Target="Host" Name="ArchiveIO">0</Setting><Setting Target="Host" Name="InactivityTimeout">0</Setting><Setting Target="Host" Name="SaveReplies">IndexAll</Setting><Setting Target="Adapter" Name="AllowedIPAddresses"></Setting><Setting Target="Adapter" Name="JobPerConnection">1</Setting><Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting><Setting Target="Adapter" Name="StayConnected">300</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:consent_out_mdm.PTD"><ProjectTextDocument name="Settings:consent_out_mdm" description="Settings for consent_out_mdm in Production User.Production">
+<![CDATA[<Item Name="consent_out_mdm" Category="Green,Tier:2,Alpha" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Adapter" Name="IPAddress">192.168.208.131</Setting><Setting Target="Adapter" Name="Port">39360</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:hospice_in_adt.PTD"><ProjectTextDocument name="Settings:hospice_in_adt" description="Settings for hospice_in_adt in Production User.Production">
+<![CDATA[<Item Name="hospice_in_adt" Category="Green,Tier:3,Zeta" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting><Setting Target="Adapter" Name="Port">48024</Setting><Setting Target="Host" Name="AlertOnError">1</Setting><Setting Target="Host" Name="ArchiveIO">0</Setting><Setting Target="Host" Name="InactivityTimeout"></Setting><Setting Target="Host" Name="SaveReplies">NotOKs</Setting><Setting Target="Adapter" Name="AllowedIPAddresses"></Setting><Setting Target="Adapter" Name="JobPerConnection">0</Setting><Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting><Setting Target="Adapter" Name="StayConnected">600</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:hospice_out_adt.PTD"><ProjectTextDocument name="Settings:hospice_out_adt" description="Settings for hospice_out_adt in Production User.Production">
+<![CDATA[<Item Name="hospice_out_adt" Category="Orange,Tier:2,Delta" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="This will be decommissioned" LogTraceEvents="false" Schedule=""><Setting Target="Adapter" Name="IPAddress">10.243.141.163</Setting><Setting Target="Adapter" Name="Port">62452</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:rehab_in_adt.PTD"><ProjectTextDocument name="Settings:rehab_in_adt" description="Settings for rehab_in_adt in Production User.Production">
+<![CDATA[<Item Name="rehab_in_adt" Category="Red,Tier:4,Zeta" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting><Setting Target="Adapter" Name="Port">36973</Setting><Setting Target="Host" Name="AlertOnError">1</Setting><Setting Target="Host" Name="ArchiveIO">0</Setting><Setting Target="Host" Name="InactivityTimeout">300</Setting><Setting Target="Host" Name="SaveReplies">None</Setting><Setting Target="Adapter" Name="AllowedIPAddresses"></Setting><Setting Target="Adapter" Name="JobPerConnection">0</Setting><Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting><Setting Target="Adapter" Name="StayConnected">300</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:rehab_out_adt.PTD"><ProjectTextDocument name="Settings:rehab_out_adt" description="Settings for rehab_out_adt in Production User.Production">
+<![CDATA[<Item Name="rehab_out_adt" Category="Red,Tier:6,Epsilon" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Adapter" Name="IPAddress">192.168.7.143</Setting><Setting Target="Adapter" Name="Port">27285</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:outreach_in_orm.PTD"><ProjectTextDocument name="Settings:outreach_in_orm" description="Settings for outreach_in_orm in Production User.Production">
+<![CDATA[<Item Name="outreach_in_orm" Category="Purple,Tier:5,Delta" ClassName="EnsLib.HL7.Service.TCPService" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Host" Name="MessageSchemaCategory">2.3</Setting><Setting Target="Adapter" Name="Port">10955</Setting><Setting Target="Host" Name="AlertOnError">1</Setting><Setting Target="Host" Name="ArchiveIO">0</Setting><Setting Target="Host" Name="InactivityTimeout">0</Setting><Setting Target="Host" Name="SaveReplies">None</Setting><Setting Target="Adapter" Name="AllowedIPAddresses"></Setting><Setting Target="Adapter" Name="JobPerConnection">1</Setting><Setting Target="Adapter" Name="LocalInterface">127.0.0.1</Setting><Setting Target="Adapter" Name="StayConnected">300</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+<Document name="Settings:outreach_out_oru.PTD"><ProjectTextDocument name="Settings:outreach_out_oru" description="Settings for outreach_out_oru in Production User.Production">
+<![CDATA[<Item Name="outreach_out_oru" Category="Purple,Tier:3,Gamma" ClassName="EnsLib.HL7.Operation.TCPOperation" PoolSize="1" Enabled="true" Foreground="false" Comment="" LogTraceEvents="false" Schedule=""><Setting Target="Adapter" Name="IPAddress">10.201.244.175</Setting><Setting Target="Adapter" Name="Port">63624</Setting></Item>
+]]></ProjectTextDocument>
+</Document>
+
+</Export>
+

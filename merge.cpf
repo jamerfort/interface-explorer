@@ -1,0 +1,4 @@
+# Example configuration merge file.
+
+[Actions]
+ConfigProduction:Namespace=DEMO,Path=/home/irisowner/dev/example_production.xml,Name=DEMO.Production,AutoStart=1

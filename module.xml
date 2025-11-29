@@ -1,0 +1,21 @@
+<Export generator="Cache" version="25">
+  <Document name="interface-explorer.ZPM">
+    <Module>
+      <Name>interface-explorer</Name>
+      <Version>0.1.0</Version>
+      <Description>Explore Interfaces by filtering/searching</Description>
+      <Keywords>python, wsgi, interface, service, process, operation</Keywords>
+      <Author>
+        <Person>Eric Fortenberry</Person>
+        <Organization></Organization>
+        <CopyrightDate>2025</CopyrightDate>
+        <License>MIT</License>
+        <Notes></Notes>
+      </Author>
+      <Packaging>module</Packaging>
+      <SystemRequirements Version="&gt;=2024.1" Interoperability="enabled"/>
+      <FileCopy Name="./interface-explorer/" Target="${cspDir}"/>
+      <WebApplication Url="/interface-explorer" AutheEnabled="32" Description="" MatchRoles=":${globalsDbRole}" NameSpace="${ns}" WSGIAppLocation="${cspDir}" WSGIAppName="interface-explorer" WSGICallable="app" DispatchClass="%SYS.Python.WSGI"/>
+    </Module>
+  </Document>
+</Export>

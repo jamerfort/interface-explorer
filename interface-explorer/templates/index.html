@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Interface Explorer</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="" />
+  <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='style.css') }}">
+  <link rel="icon" href="{{ url_for('static', filename='favicon.png') }}">
+
+  <script src="{{ url_for('static', filename='vue.global.prod.js') }}"></script>
+  <script src="{{ url_for('static', filename='vue/load.js') }}"></script>
+  <script src="{{ url_for('static', filename='vue/ie_column_select.js') }}"></script>
+  <script src="{{ url_for('static', filename='vue/ie_table.js') }}"></script>
+  <script src="{{ url_for('static', filename='vue/ie_service_conns_table.js') }}"></script>
+  <script src="{{ url_for('static', filename='vue/ie_process_conns_table.js') }}"></script>
+  <script src="{{ url_for('static', filename='vue/ie_operation_conns_table.js') }}"></script>
+  <script src="{{ url_for('static', filename='vue/ie_search_bar.js') }}"></script>
+  <script src="{{ url_for('static', filename='vue/ie_app.js') }}"></script>
+</head>
+<body id="app">
+  <ie-app/>
+</body>
+</html>

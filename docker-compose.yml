@@ -1,0 +1,12 @@
+services:
+  iris:
+    build:
+      dockerfile: Dockerfile
+    restart: always
+    environment:
+      - ISC_CPF_MERGE_FILE=/home/irisowner/dev/merge.cpf
+    command: --check-caps false --ISCAgent false
+    ports:
+      - 32800:52773
+    volumes:
+      - ./:/home/irisowner/dev
